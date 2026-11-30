@@ -1,6 +1,19 @@
 {
   "runs": [
     {
+      "run_id": "run-2026-11-30-morning-1796027789",
+      "edition_id": "2026-11-30-morning",
+      "timestamp_ist": "2026-11-30T14:07:49.600568+05:30",
+      "status": "published_delayed",
+      "sources_checked": 14,
+      "raw_items_collected": 319,
+      "clusters_verified": 116,
+      "duration_seconds": 79.64,
+      "ai_provider": "gemini:gemini-flash-lite-latest",
+      "tokens_used": 10806,
+      "notes": "Saved to archive/2026/11/2026-11-30-morning.json"
+    },
+    {
       "run_id": "run-2026-11-29-evening-1795984783",
       "edition_id": "2026-11-29-evening",
       "timestamp_ist": "2026-11-30T02:12:15.460719+05:30",
