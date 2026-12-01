@@ -1,7 +1,47 @@
 {
-  "total_editions": 62,
-  "last_updated_ist": "2026-12-01T21:46:00.492261+05:30",
+  "total_editions": 63,
+  "last_updated_ist": "2026-12-02T00:56:26.320756+05:30",
   "editions": [
+    {
+      "edition_id": "2026-12-02-morning",
+      "title": "Tamil Nadu Politics – Morning Brief – 2 December 2026",
+      "date": "2026-12-02",
+      "edition_type": "morning",
+      "is_test_sample": false,
+      "status": "published",
+      "published_at_ist": "2026-12-02T00:56:26.320756+05:30",
+      "coverage_start_ist": "2026-12-01T18:00:00+05:30",
+      "coverage_end_ist": "2026-12-02T06:00:00+05:30",
+      "coverage_window": "2026-12-01T18:00:00+05:30 to 2026-12-02T06:00:00+05:30",
+      "reading_time_minutes": 10,
+      "headline": "Lok Sabha Passes Delimitation Bill as DMK's Strategic Support Triggers Major Political Realignments across Tamil Nadu",
+      "summary_text": "- Lok Sabha Clears Delimitation Bill, Sparking Fierce Coalition Friction and Opposition Accusations in Tamil Nadu\n- DMK Leader A. Raja Draws Ideological Rubicon, Reaffirming Unyielding Opposition to NEET, NEP, and Hindutva",
+      "parties": [
+        "AIADMK",
+        "AMMK",
+        "BJP",
+        "DMDK",
+        "DMK",
+        "PMK",
+        "TVK"
+      ],
+      "topics": [
+        "Agriculture & Water",
+        "Assembly, Courts & Policy",
+        "Centre–State Relations",
+        "Education & NEET",
+        "Elections",
+        "Government & Administration"
+      ],
+      "districts": [
+        "Chennai",
+        "Kallakurichi",
+        "Madurai",
+        "Tiruvannamalai"
+      ],
+      "url": "edition.html?id=2026-12-02-morning",
+      "json_path": "archive/2026/12/2026-12-02-morning.json"
+    },
     {
       "edition_id": "2026-12-01-morning",
       "title": "Tamil Nadu Politics – Morning Brief – 1 December 2026",
