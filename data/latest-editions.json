@@ -1,7 +1,7 @@
 {
-  "last_updated_ist": "2026-11-30T14:07:49.600673+05:30",
+  "last_updated_ist": "2026-12-01T08:05:00.788264+05:30",
   "system_status": "operational",
-  "status_message": "Last published — Evening: 2026-11-30T02:12:15.460816+05:30; Morning: 2026-11-30T14:07:49.600673+05:30.",
+  "status_message": "Last published — Evening: 2026-12-01T08:05:00.788264+05:30; Morning: 2026-11-30T14:07:49.600673+05:30.",
   "morning": {
     "edition_id": "2026-11-30-morning",
     "title": "Tamil Nadu Politics – Morning Brief – 30 November 2026",
@@ -42,27 +42,27 @@
     "url": "edition.html?id=2026-11-30-morning"
   },
   "evening": {
-    "edition_id": "2026-11-29-evening",
-    "title": "Tamil Nadu Politics – Evening Brief – 29 November 2026",
-    "date": "2026-11-29",
+    "edition_id": "2026-11-30-evening",
+    "title": "Tamil Nadu Politics – Evening Brief – 30 November 2026",
+    "date": "2026-11-30",
     "edition_type": "evening",
     "is_test_sample": false,
     "status": "published_delayed",
-    "scheduled_time_ist": "2026-11-29T18:00:00+05:30",
-    "generated_at_ist": "2026-11-30T02:12:15.460576+05:30",
-    "published_at_ist": "2026-11-30T02:12:15.460816+05:30",
-    "coverage_start_ist": "2026-11-29T06:00:00+05:30",
-    "coverage_end_ist": "2026-11-29T18:00:00+05:30",
+    "scheduled_time_ist": "2026-11-30T18:00:00+05:30",
+    "generated_at_ist": "2026-12-01T08:05:00.787934+05:30",
+    "published_at_ist": "2026-12-01T08:05:00.788264+05:30",
+    "coverage_start_ist": "2026-11-30T06:00:00+05:30",
+    "coverage_end_ist": "2026-11-30T18:00:00+05:30",
     "reading_time_minutes": 10,
     "word_count": 1500,
-    "headline": "DMK Defies INDIA Bloc Outreach and Rejects Congress Pleas to Oppose Constituency Redelineation Bill in Parliament",
-    "big_picture_excerpt": "- Stalin Rejects Rahul Gandhi's Last-Ditch Plea as DMK Confirms Support for Redelineation Bill",
+    "headline": "DMK Breaks with INDIA Bloc to Support Delimitation Bill; Internal Purge and Alliance Rifts Intensify",
+    "big_picture_excerpt": "- Stalin Rejects INDIA Bloc Appeals to Support Federal Delimitation Bill\n- DMK Sacks Former Minister Mano Thangaraj Over Delimitation Dissent",
     "parties": [
-      "AIADMK",
       "BJP",
       "DMK",
       "INC",
-      "TVK"
+      "TVK",
+      "VCK"
     ],
     "topics": [
       "Assembly, Courts & Policy",
@@ -70,17 +70,15 @@
       "Education & NEET",
       "Elections",
       "Government & Administration",
-      "Infrastructure & Economy",
       "Political Parties"
     ],
     "districts": [
       "Chennai",
-      "Cuddalore",
-      "Karur",
-      "Mayiladuthurai"
+      "Kanniyakumari",
+      "Thanjavur"
     ],
-    "json_path": "archive/2026/11/2026-11-29-evening.json",
-    "md_path": "archive/2026/11/2026-11-29-evening.md",
-    "url": "edition.html?id=2026-11-29-evening"
+    "json_path": "archive/2026/11/2026-11-30-evening.json",
+    "md_path": "archive/2026/11/2026-11-30-evening.md",
+    "url": "edition.html?id=2026-11-30-evening"
   }
 }
