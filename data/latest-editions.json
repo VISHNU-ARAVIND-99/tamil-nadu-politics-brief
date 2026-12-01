@@ -1,45 +1,48 @@
 {
-  "last_updated_ist": "2026-12-01T08:05:00.788264+05:30",
+  "last_updated_ist": "2026-12-01T21:46:00.492261+05:30",
   "system_status": "operational",
-  "status_message": "Last published — Evening: 2026-12-01T08:05:00.788264+05:30; Morning: 2026-11-30T14:07:49.600673+05:30.",
+  "status_message": "Last published — Evening: 2026-12-01T08:05:00.788264+05:30; Morning: 2026-12-01T21:46:00.492261+05:30.",
   "morning": {
-    "edition_id": "2026-11-30-morning",
-    "title": "Tamil Nadu Politics – Morning Brief – 30 November 2026",
-    "date": "2026-11-30",
+    "edition_id": "2026-12-01-morning",
+    "title": "Tamil Nadu Politics – Morning Brief – 1 December 2026",
+    "date": "2026-12-01",
     "edition_type": "morning",
     "is_test_sample": false,
     "status": "published_delayed",
-    "scheduled_time_ist": "2026-11-30T06:00:00+05:30",
-    "generated_at_ist": "2026-11-30T14:07:49.600387+05:30",
-    "published_at_ist": "2026-11-30T14:07:49.600673+05:30",
-    "coverage_start_ist": "2026-11-29T18:00:00+05:30",
-    "coverage_end_ist": "2026-11-30T06:00:00+05:30",
+    "scheduled_time_ist": "2026-12-01T06:00:00+05:30",
+    "generated_at_ist": "2026-12-01T21:46:00.491928+05:30",
+    "published_at_ist": "2026-12-01T21:46:00.492261+05:30",
+    "coverage_start_ist": "2026-11-30T18:00:00+05:30",
+    "coverage_end_ist": "2026-12-01T06:00:00+05:30",
     "reading_time_minutes": 10,
     "word_count": 1500,
-    "headline": "DMK's Pivot on Lok Sabha Delimitation Triggers Major Political Upheaval Across Tamil Nadu",
-    "big_picture_excerpt": "- Rahul Gandhi Urges Stalin to Oppose Delimitation, Warning of Democratic Collapse\n- Madras High Court Grants Lakshmi Venu Leave to Sue Brother in TVS Family Property Dispute",
+    "headline": "DMK Faces Internal Turmoil and Opposition Backlash Over Delimitation Bill Stance as CM Vijay Rolls Out Major Health Scheme",
+    "big_picture_excerpt": "- DMK Purges Mano Thangaraj After Stalin Declares Equidistance from BJP and INDIA Bloc over Delimitation",
     "parties": [
-      "AIADMK",
       "BJP",
       "DMK",
       "INC",
-      "MDMK",
-      "TVK",
-      "VCK"
+      "Left Parties",
+      "PMK",
+      "TVK"
     ],
     "topics": [
+      "Agriculture & Water",
       "Assembly, Courts & Policy",
       "Centre–State Relations",
       "Elections",
-      "Government & Administration"
+      "Government & Administration",
+      "Political Parties"
     ],
     "districts": [
       "Chennai",
-      "Karur"
+      "Kanniyakumari",
+      "Thanjavur",
+      "Tiruchirappalli"
     ],
-    "json_path": "archive/2026/11/2026-11-30-morning.json",
-    "md_path": "archive/2026/11/2026-11-30-morning.md",
-    "url": "edition.html?id=2026-11-30-morning"
+    "json_path": "archive/2026/12/2026-12-01-morning.json",
+    "md_path": "archive/2026/12/2026-12-01-morning.md",
+    "url": "edition.html?id=2026-12-01-morning"
   },
   "evening": {
     "edition_id": "2026-11-30-evening",
