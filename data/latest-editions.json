@@ -1,49 +1,45 @@
 {
-  "last_updated_ist": "2026-12-02T16:30:47.726539+05:30",
+  "last_updated_ist": "2026-12-03T03:12:17.105579+05:30",
   "system_status": "operational",
-  "status_message": "Last published — Evening: 2026-12-02T16:30:47.726539+05:30; Morning: 2026-12-02T00:56:26.320756+05:30.",
+  "status_message": "Last published — Evening: 2026-12-02T16:30:47.726539+05:30; Morning: 2026-12-03T03:12:17.105579+05:30.",
   "morning": {
-    "edition_id": "2026-12-02-morning",
-    "title": "Tamil Nadu Politics – Morning Brief – 2 December 2026",
-    "date": "2026-12-02",
+    "edition_id": "2026-12-03-morning",
+    "title": "Tamil Nadu Politics – Morning Brief – 3 December 2026",
+    "date": "2026-12-03",
     "edition_type": "morning",
     "is_test_sample": false,
     "status": "published",
-    "scheduled_time_ist": "2026-12-02T06:00:00+05:30",
-    "generated_at_ist": "2026-12-02T00:56:26.320459+05:30",
-    "published_at_ist": "2026-12-02T00:56:26.320756+05:30",
-    "coverage_start_ist": "2026-12-01T18:00:00+05:30",
-    "coverage_end_ist": "2026-12-02T06:00:00+05:30",
+    "scheduled_time_ist": "2026-12-03T06:00:00+05:30",
+    "generated_at_ist": "2026-12-03T03:12:17.105292+05:30",
+    "published_at_ist": "2026-12-03T03:12:17.105579+05:30",
+    "coverage_start_ist": "2026-12-02T18:00:00+05:30",
+    "coverage_end_ist": "2026-12-03T06:00:00+05:30",
     "reading_time_minutes": 10,
     "word_count": 1500,
-    "headline": "Lok Sabha Passes Delimitation Bill as DMK's Strategic Support Triggers Major Political Realignments across Tamil Nadu",
-    "big_picture_excerpt": "- Lok Sabha Clears Delimitation Bill, Sparking Fierce Coalition Friction and Opposition Accusations in Tamil Nadu\n- DMK Leader A. Raja Draws Ideological Rubicon, Reaffirming Unyielding Opposition to NEET, NEP, and Hindutva",
+    "headline": "Delimitation Row Erupts as DMK Backs Central Legislation, Sparking Vandalism at MP Kanimozhi's Delhi Residence and Severe Alliance Backlash",
+    "big_picture_excerpt": "- Indian Youth Congress Activists Vandalize DMK MP Kanimozhi's Delhi Residence Over Delimitation Bill Support\n- Udhayanidhi Stalin Clarifies DMK Stance, Rules Out Future Alliances With BJP and Congress\n- Tamil Nadu CM C. Joseph Vijay Invited to Attend Nobel Peace Prize Ceremony in Oslo",
     "parties": [
       "AIADMK",
-      "AMMK",
       "BJP",
-      "DMDK",
       "DMK",
-      "PMK",
       "TVK"
     ],
     "topics": [
-      "Agriculture & Water",
       "Assembly, Courts & Policy",
       "Centre–State Relations",
-      "Education & NEET",
       "Elections",
-      "Government & Administration"
+      "Government & Administration",
+      "Infrastructure & Economy",
+      "Political Parties",
+      "Public Protests & Labour"
     ],
     "districts": [
       "Chennai",
-      "Kallakurichi",
-      "Madurai",
       "Tiruvannamalai"
     ],
-    "json_path": "archive/2026/12/2026-12-02-morning.json",
-    "md_path": "archive/2026/12/2026-12-02-morning.md",
-    "url": "edition.html?id=2026-12-02-morning"
+    "json_path": "archive/2026/12/2026-12-03-morning.json",
+    "md_path": "archive/2026/12/2026-12-03-morning.md",
+    "url": "edition.html?id=2026-12-03-morning"
   },
   "evening": {
     "edition_id": "2026-12-02-evening",
