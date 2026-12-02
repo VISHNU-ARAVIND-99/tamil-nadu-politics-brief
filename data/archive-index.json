@@ -1,7 +1,42 @@
 {
-  "total_editions": 63,
-  "last_updated_ist": "2026-12-02T00:56:26.320756+05:30",
+  "total_editions": 64,
+  "last_updated_ist": "2026-12-02T16:30:47.726539+05:30",
   "editions": [
+    {
+      "edition_id": "2026-12-02-evening",
+      "title": "Tamil Nadu Politics – Evening Brief – 2 December 2026",
+      "date": "2026-12-02",
+      "edition_type": "evening",
+      "is_test_sample": false,
+      "status": "published",
+      "published_at_ist": "2026-12-02T16:30:47.726539+05:30",
+      "coverage_start_ist": "2026-12-02T06:00:00+05:30",
+      "coverage_end_ist": "2026-12-02T18:00:00+05:30",
+      "coverage_window": "2026-12-02T06:00:00+05:30 to 2026-12-02T18:00:00+05:30",
+      "reading_time_minutes": 10,
+      "headline": "DMK Defends Lok Sabha Vote on Delimitation Bill as Opposition Parties Allege Behind-the-Scenes Pact with Centre",
+      "summary_text": "- Stalin Defends DMK Support for Delimitation Bill Amid Fierce Opposition Backlash",
+      "parties": [
+        "AIADMK",
+        "BJP",
+        "DMK",
+        "INC",
+        "TVK"
+      ],
+      "topics": [
+        "Assembly, Courts & Policy",
+        "Centre–State Relations",
+        "Elections",
+        "Government & Administration",
+        "Political Parties",
+        "Public Protests & Labour"
+      ],
+      "districts": [
+        "Chennai"
+      ],
+      "url": "edition.html?id=2026-12-02-evening",
+      "json_path": "archive/2026/12/2026-12-02-evening.json"
+    },
     {
       "edition_id": "2026-12-02-morning",
       "title": "Tamil Nadu Politics – Morning Brief – 2 December 2026",
