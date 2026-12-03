@@ -1,6 +1,19 @@
 {
   "runs": [
     {
+      "run_id": "run-2026-12-03-evening-1796310456",
+      "edition_id": "2026-12-03-evening",
+      "timestamp_ist": "2026-12-03T20:43:55.455098+05:30",
+      "status": "published_delayed",
+      "sources_checked": 14,
+      "raw_items_collected": 196,
+      "clusters_verified": 72,
+      "duration_seconds": 379.01,
+      "ai_provider": "inshorts_extractive:HTTP Error 404: Not Found - {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.\",\n    ",
+      "tokens_used": 0,
+      "notes": "Saved to archive/2026/12/2026-12-03-evening.json"
+    },
+    {
       "run_id": "run-2026-12-03-morning-1796247678",
       "edition_id": "2026-12-03-morning",
       "timestamp_ist": "2026-12-03T03:12:17.105483+05:30",

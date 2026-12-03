@@ -1,7 +1,45 @@
 {
-  "total_editions": 65,
-  "last_updated_ist": "2026-12-03T03:12:17.105579+05:30",
+  "total_editions": 66,
+  "last_updated_ist": "2026-12-03T20:43:55.455196+05:30",
   "editions": [
+    {
+      "edition_id": "2026-12-03-evening",
+      "title": "Tamil Nadu Politics – Evening Brief – 3 December 2026",
+      "date": "2026-12-03",
+      "edition_type": "evening",
+      "is_test_sample": false,
+      "status": "published_delayed",
+      "published_at_ist": "2026-12-03T20:43:55.455196+05:30",
+      "coverage_start_ist": "2026-12-03T06:00:00+05:30",
+      "coverage_end_ist": "2026-12-03T18:00:00+05:30",
+      "coverage_window": "2026-12-03T06:00:00+05:30 to 2026-12-03T18:00:00+05:30",
+      "reading_time_minutes": 10,
+      "headline": "Rahul Gandhi weighs SC challenge to delimitation, lashes out at DMK, NCP(SP) for backing legislation",
+      "summary_text": "- CM Vijay to attend Nobel Peace Prize events in Norway, honouring jurist with Tamil Nadu roots\n- Why did the DMK change its stand on Delimitation Bill? Explained\n- Their about turn has hurt country: Rahul slams Oppn MPs who voted for delimitation bill\n- DMK has entered into deal with BJP to save itself in corruption cases: Congress",
+      "parties": [
+        "AMMK",
+        "BJP",
+        "DMK",
+        "PMK",
+        "TVK"
+      ],
+      "topics": [
+        "Assembly, Courts & Policy",
+        "Centre–State Relations",
+        "Elections",
+        "Government & Administration",
+        "Political Parties",
+        "Public Protests & Labour"
+      ],
+      "districts": [
+        "Chennai",
+        "Kallakurichi",
+        "Madurai",
+        "Namakkal"
+      ],
+      "url": "edition.html?id=2026-12-03-evening",
+      "json_path": "archive/2026/12/2026-12-03-evening.json"
+    },
     {
       "edition_id": "2026-12-03-morning",
       "title": "Tamil Nadu Politics – Morning Brief – 3 December 2026",

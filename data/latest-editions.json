@@ -1,7 +1,7 @@
 {
-  "last_updated_ist": "2026-12-03T03:12:17.105579+05:30",
+  "last_updated_ist": "2026-12-03T20:43:55.455196+05:30",
   "system_status": "operational",
-  "status_message": "Last published — Evening: 2026-12-02T16:30:47.726539+05:30; Morning: 2026-12-03T03:12:17.105579+05:30.",
+  "status_message": "Last published — Evening: 2026-12-03T20:43:55.455196+05:30; Morning: 2026-12-03T03:12:17.105579+05:30.",
   "morning": {
     "edition_id": "2026-12-03-morning",
     "title": "Tamil Nadu Politics – Morning Brief – 3 December 2026",
@@ -42,26 +42,26 @@
     "url": "edition.html?id=2026-12-03-morning"
   },
   "evening": {
-    "edition_id": "2026-12-02-evening",
-    "title": "Tamil Nadu Politics – Evening Brief – 2 December 2026",
-    "date": "2026-12-02",
+    "edition_id": "2026-12-03-evening",
+    "title": "Tamil Nadu Politics – Evening Brief – 3 December 2026",
+    "date": "2026-12-03",
     "edition_type": "evening",
     "is_test_sample": false,
-    "status": "published",
-    "scheduled_time_ist": "2026-12-02T18:00:00+05:30",
-    "generated_at_ist": "2026-12-02T16:30:47.726241+05:30",
-    "published_at_ist": "2026-12-02T16:30:47.726539+05:30",
-    "coverage_start_ist": "2026-12-02T06:00:00+05:30",
-    "coverage_end_ist": "2026-12-02T18:00:00+05:30",
+    "status": "published_delayed",
+    "scheduled_time_ist": "2026-12-03T18:00:00+05:30",
+    "generated_at_ist": "2026-12-03T20:43:55.449754+05:30",
+    "published_at_ist": "2026-12-03T20:43:55.455196+05:30",
+    "coverage_start_ist": "2026-12-03T06:00:00+05:30",
+    "coverage_end_ist": "2026-12-03T18:00:00+05:30",
     "reading_time_minutes": 10,
     "word_count": 1500,
-    "headline": "DMK Defends Lok Sabha Vote on Delimitation Bill as Opposition Parties Allege Behind-the-Scenes Pact with Centre",
-    "big_picture_excerpt": "- Stalin Defends DMK Support for Delimitation Bill Amid Fierce Opposition Backlash",
+    "headline": "Rahul Gandhi weighs SC challenge to delimitation, lashes out at DMK, NCP(SP) for backing legislation",
+    "big_picture_excerpt": "- CM Vijay to attend Nobel Peace Prize events in Norway, honouring jurist with Tamil Nadu roots\n- Why did the DMK change its stand on Delimitation Bill? Explained\n- Their about turn has hurt country: Rahul slams Oppn MPs who voted for delimitation bill\n- DMK has entered into deal with BJP to save itself in corruption cases: Congress",
     "parties": [
-      "AIADMK",
+      "AMMK",
       "BJP",
       "DMK",
-      "INC",
+      "PMK",
       "TVK"
     ],
     "topics": [
@@ -73,10 +73,13 @@
       "Public Protests & Labour"
     ],
     "districts": [
-      "Chennai"
+      "Chennai",
+      "Kallakurichi",
+      "Madurai",
+      "Namakkal"
     ],
-    "json_path": "archive/2026/12/2026-12-02-evening.json",
-    "md_path": "archive/2026/12/2026-12-02-evening.md",
-    "url": "edition.html?id=2026-12-02-evening"
+    "json_path": "archive/2026/12/2026-12-03-evening.json",
+    "md_path": "archive/2026/12/2026-12-03-evening.md",
+    "url": "edition.html?id=2026-12-03-evening"
   }
 }
