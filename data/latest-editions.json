@@ -1,27 +1,28 @@
 {
-  "last_updated_ist": "2026-12-03T20:43:55.455196+05:30",
+  "last_updated_ist": "2026-12-04T06:42:01.438052+05:30",
   "system_status": "operational",
-  "status_message": "Last published — Evening: 2026-12-03T20:43:55.455196+05:30; Morning: 2026-12-03T03:12:17.105579+05:30.",
+  "status_message": "Last published — Evening: 2026-12-03T20:43:55.455196+05:30; Morning: 2026-12-04T06:42:01.438052+05:30.",
   "morning": {
-    "edition_id": "2026-12-03-morning",
-    "title": "Tamil Nadu Politics – Morning Brief – 3 December 2026",
-    "date": "2026-12-03",
+    "edition_id": "2026-12-04-morning",
+    "title": "Tamil Nadu Politics – Morning Brief – 4 December 2026",
+    "date": "2026-12-04",
     "edition_type": "morning",
     "is_test_sample": false,
     "status": "published",
-    "scheduled_time_ist": "2026-12-03T06:00:00+05:30",
-    "generated_at_ist": "2026-12-03T03:12:17.105292+05:30",
-    "published_at_ist": "2026-12-03T03:12:17.105579+05:30",
-    "coverage_start_ist": "2026-12-02T18:00:00+05:30",
-    "coverage_end_ist": "2026-12-03T06:00:00+05:30",
+    "scheduled_time_ist": "2026-12-04T06:00:00+05:30",
+    "generated_at_ist": "2026-12-04T06:42:01.437750+05:30",
+    "published_at_ist": "2026-12-04T06:42:01.438052+05:30",
+    "coverage_start_ist": "2026-12-03T18:00:00+05:30",
+    "coverage_end_ist": "2026-12-04T06:00:00+05:30",
     "reading_time_minutes": 10,
     "word_count": 1500,
-    "headline": "Delimitation Row Erupts as DMK Backs Central Legislation, Sparking Vandalism at MP Kanimozhi's Delhi Residence and Severe Alliance Backlash",
-    "big_picture_excerpt": "- Indian Youth Congress Activists Vandalize DMK MP Kanimozhi's Delhi Residence Over Delimitation Bill Support\n- Udhayanidhi Stalin Clarifies DMK Stance, Rules Out Future Alliances With BJP and Congress\n- Tamil Nadu CM C. Joseph Vijay Invited to Attend Nobel Peace Prize Ceremony in Oslo",
+    "headline": "DMK-Congress Alliance Teeters Amid Delimitation Row as Rahul Gandhi Castigates Tamil Nadu Partners",
+    "big_picture_excerpt": "- Rahul Gandhi Attacks DMK and NCP(SP) for Backing Delimitation Bills, Accusing Allies of a Political U-Turn",
     "parties": [
       "AIADMK",
       "BJP",
       "DMK",
+      "INC",
       "TVK"
     ],
     "topics": [
@@ -29,17 +30,18 @@
       "Centre–State Relations",
       "Elections",
       "Government & Administration",
-      "Infrastructure & Economy",
-      "Political Parties",
-      "Public Protests & Labour"
+      "Political Parties"
     ],
     "districts": [
       "Chennai",
-      "Tiruvannamalai"
+      "Cuddalore",
+      "Kallakurichi",
+      "Karur",
+      "Virudhunagar"
     ],
-    "json_path": "archive/2026/12/2026-12-03-morning.json",
-    "md_path": "archive/2026/12/2026-12-03-morning.md",
-    "url": "edition.html?id=2026-12-03-morning"
+    "json_path": "archive/2026/12/2026-12-04-morning.json",
+    "md_path": "archive/2026/12/2026-12-04-morning.md",
+    "url": "edition.html?id=2026-12-04-morning"
   },
   "evening": {
     "edition_id": "2026-12-03-evening",

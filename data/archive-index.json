@@ -1,7 +1,45 @@
 {
-  "total_editions": 66,
-  "last_updated_ist": "2026-12-03T20:43:55.455196+05:30",
+  "total_editions": 67,
+  "last_updated_ist": "2026-12-04T06:42:01.438052+05:30",
   "editions": [
+    {
+      "edition_id": "2026-12-04-morning",
+      "title": "Tamil Nadu Politics – Morning Brief – 4 December 2026",
+      "date": "2026-12-04",
+      "edition_type": "morning",
+      "is_test_sample": false,
+      "status": "published",
+      "published_at_ist": "2026-12-04T06:42:01.438052+05:30",
+      "coverage_start_ist": "2026-12-03T18:00:00+05:30",
+      "coverage_end_ist": "2026-12-04T06:00:00+05:30",
+      "coverage_window": "2026-12-03T18:00:00+05:30 to 2026-12-04T06:00:00+05:30",
+      "reading_time_minutes": 10,
+      "headline": "DMK-Congress Alliance Teeters Amid Delimitation Row as Rahul Gandhi Castigates Tamil Nadu Partners",
+      "summary_text": "- Rahul Gandhi Attacks DMK and NCP(SP) for Backing Delimitation Bills, Accusing Allies of a Political U-Turn",
+      "parties": [
+        "AIADMK",
+        "BJP",
+        "DMK",
+        "INC",
+        "TVK"
+      ],
+      "topics": [
+        "Assembly, Courts & Policy",
+        "Centre–State Relations",
+        "Elections",
+        "Government & Administration",
+        "Political Parties"
+      ],
+      "districts": [
+        "Chennai",
+        "Cuddalore",
+        "Kallakurichi",
+        "Karur",
+        "Virudhunagar"
+      ],
+      "url": "edition.html?id=2026-12-04-morning",
+      "json_path": "archive/2026/12/2026-12-04-morning.json"
+    },
     {
       "edition_id": "2026-12-03-evening",
       "title": "Tamil Nadu Politics – Evening Brief – 3 December 2026",
