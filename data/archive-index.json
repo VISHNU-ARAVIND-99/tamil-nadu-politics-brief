@@ -1,7 +1,47 @@
 {
-  "total_editions": 68,
-  "last_updated_ist": "2026-12-05T02:32:31.851368+05:30",
+  "total_editions": 69,
+  "last_updated_ist": "2026-12-05T13:31:06.534588+05:30",
   "editions": [
+    {
+      "edition_id": "2026-12-05-morning",
+      "title": "Tamil Nadu Politics – Morning Brief – 5 December 2026",
+      "date": "2026-12-05",
+      "edition_type": "morning",
+      "is_test_sample": false,
+      "status": "published_delayed",
+      "published_at_ist": "2026-12-05T13:31:06.534588+05:30",
+      "coverage_start_ist": "2026-12-04T18:00:00+05:30",
+      "coverage_end_ist": "2026-12-05T06:00:00+05:30",
+      "coverage_window": "2026-12-04T18:00:00+05:30 to 2026-12-05T06:00:00+05:30",
+      "reading_time_minutes": 10,
+      "headline": "DMK MLA Vasantham Karthikeyan Arrested Over Official Threats; DMK-Congress Alliance Shatters Amid Delimitation Row",
+      "summary_text": "- DMK MLA Vasantham Karthikeyan Arrested at Chennai Airport After Madras High Court Rejects Anticipatory Bail\n- DMK and Congress Alliance Collapses Completely as Dayanidhi Maran Uses 'Pappu' Slur Against Rahul Gandhi",
+      "parties": [
+        "AIADMK",
+        "BJP",
+        "DMK",
+        "INC",
+        "Left Parties",
+        "TVK"
+      ],
+      "topics": [
+        "Assembly, Courts & Policy",
+        "Centre–State Relations",
+        "Elections",
+        "Government & Administration",
+        "Public Protests & Labour"
+      ],
+      "districts": [
+        "Chennai",
+        "Cuddalore",
+        "Kallakurichi",
+        "Madurai",
+        "Nilgiris",
+        "Tiruvannamalai"
+      ],
+      "url": "edition.html?id=2026-12-05-morning",
+      "json_path": "archive/2026/12/2026-12-05-morning.json"
+    },
     {
       "edition_id": "2026-12-04-evening",
       "title": "Tamil Nadu Politics – Evening Brief – 4 December 2026",
