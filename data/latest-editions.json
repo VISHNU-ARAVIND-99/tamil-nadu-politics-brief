@@ -1,29 +1,28 @@
 {
-  "last_updated_ist": "2026-12-07T02:13:44.595456+05:30",
+  "last_updated_ist": "2026-12-07T14:00:49.318841+05:30",
   "system_status": "operational",
-  "status_message": "Last published — Evening: 2026-12-07T02:13:44.595456+05:30; Morning: 2026-12-06T13:16:16.217370+05:30.",
+  "status_message": "Last published — Evening: 2026-12-07T02:13:44.595456+05:30; Morning: 2026-12-07T14:00:49.318841+05:30.",
   "morning": {
-    "edition_id": "2026-12-06-morning",
-    "title": "Tamil Nadu Politics – Morning Brief – 6 December 2026",
-    "date": "2026-12-06",
+    "edition_id": "2026-12-07-morning",
+    "title": "Tamil Nadu Politics – Morning Brief – 7 December 2026",
+    "date": "2026-12-07",
     "edition_type": "morning",
     "is_test_sample": false,
     "status": "published_delayed",
-    "scheduled_time_ist": "2026-12-06T06:00:00+05:30",
-    "generated_at_ist": "2026-12-06T13:16:16.217086+05:30",
-    "published_at_ist": "2026-12-06T13:16:16.217370+05:30",
-    "coverage_start_ist": "2026-12-05T18:00:00+05:30",
-    "coverage_end_ist": "2026-12-06T06:00:00+05:30",
+    "scheduled_time_ist": "2026-12-07T06:00:00+05:30",
+    "generated_at_ist": "2026-12-07T14:00:49.318521+05:30",
+    "published_at_ist": "2026-12-07T14:00:49.318841+05:30",
+    "coverage_start_ist": "2026-12-06T18:00:00+05:30",
+    "coverage_end_ist": "2026-12-07T06:00:00+05:30",
     "reading_time_minutes": 10,
     "word_count": 1500,
-    "headline": "DMK Expels Former Minister Mano Thangaraj Over Delimitation Dissent as Arrest of Rishivandiyam MLA Triggers Statewide Political Firestorm",
-    "big_picture_excerpt": "- DMK Permanently Expels Former Minister Mano Thangaraj Over Delimitation Stance\n- Rishivandiyam DMK MLA Vasantham Karthikeyan Arrested at Chennai Airport After High Court Rejects Bail",
+    "headline": "Prime Minister Modi Slams Ruling Coalition in Madurai as DMK Expels Rebel Leader Mano Thangaraj Over Delimitation Bill",
+    "big_picture_excerpt": "- DMK Expels Former Minister Mano Thangaraj Over Delimitation Bill Opposition\n- Supreme Court Sets Aside Madras HC Order Permitting Court Witnesses in Dayanidhi Maran Case",
     "parties": [
-      "AIADMK",
+      "AMMK",
       "BJP",
       "DMK",
       "INC",
-      "Left Parties",
       "PMK",
       "TVK"
     ],
@@ -31,8 +30,7 @@
       "Assembly, Courts & Policy",
       "Centre–State Relations",
       "Elections",
-      "Government & Administration",
-      "Political Parties"
+      "Government & Administration"
     ],
     "districts": [
       "Chennai",
@@ -41,9 +39,9 @@
       "Kanniyakumari",
       "Madurai"
     ],
-    "json_path": "archive/2026/12/2026-12-06-morning.json",
-    "md_path": "archive/2026/12/2026-12-06-morning.md",
-    "url": "edition.html?id=2026-12-06-morning"
+    "json_path": "archive/2026/12/2026-12-07-morning.json",
+    "md_path": "archive/2026/12/2026-12-07-morning.md",
+    "url": "edition.html?id=2026-12-07-morning"
   },
   "evening": {
     "edition_id": "2026-12-06-evening",
