@@ -1,47 +1,50 @@
 {
-  "last_updated_ist": "2026-12-08T07:51:30.809081+05:30",
+  "last_updated_ist": "2026-12-08T16:33:08.862015+05:30",
   "system_status": "operational",
-  "status_message": "Last published — Evening: 2026-12-08T07:51:30.809081+05:30; Morning: 2026-12-07T14:00:49.318841+05:30.",
+  "status_message": "Last published — Evening: 2026-12-08T07:51:30.809081+05:30; Morning: 2026-12-08T16:33:08.862015+05:30.",
   "morning": {
-    "edition_id": "2026-12-07-morning",
-    "title": "Tamil Nadu Politics – Morning Brief – 7 December 2026",
-    "date": "2026-12-07",
+    "edition_id": "2026-12-08-morning",
+    "title": "Tamil Nadu Politics – Morning Brief – 8 December 2026",
+    "date": "2026-12-08",
     "edition_type": "morning",
     "is_test_sample": false,
     "status": "published_delayed",
-    "scheduled_time_ist": "2026-12-07T06:00:00+05:30",
-    "generated_at_ist": "2026-12-07T14:00:49.318521+05:30",
-    "published_at_ist": "2026-12-07T14:00:49.318841+05:30",
-    "coverage_start_ist": "2026-12-06T18:00:00+05:30",
-    "coverage_end_ist": "2026-12-07T06:00:00+05:30",
+    "scheduled_time_ist": "2026-12-08T06:00:00+05:30",
+    "generated_at_ist": "2026-12-08T16:33:08.861693+05:30",
+    "published_at_ist": "2026-12-08T16:33:08.862015+05:30",
+    "coverage_start_ist": "2026-12-07T18:00:00+05:30",
+    "coverage_end_ist": "2026-12-08T06:00:00+05:30",
     "reading_time_minutes": 10,
     "word_count": 1500,
-    "headline": "Prime Minister Modi Slams Ruling Coalition in Madurai as DMK Expels Rebel Leader Mano Thangaraj Over Delimitation Bill",
-    "big_picture_excerpt": "- DMK Expels Former Minister Mano Thangaraj Over Delimitation Bill Opposition\n- Supreme Court Sets Aside Madras HC Order Permitting Court Witnesses in Dayanidhi Maran Case",
+    "headline": "Political Turbulence Intensifies in Tamil Nadu as DMK-Congress Alliance Fractures and Legal Troubles Mount for Lawmakers",
+    "big_picture_excerpt": "- DMK Senior Leader TKS Elangovan Alleges Congress Has Become TVK Spokesperson Amid Souring Alliance Ties\n- DMK President M.K. Stalin Demands Immediate Removal of Assembly Deputy Speaker Over Unserved FIR in Assault Controversy",
     "parties": [
-      "AMMK",
+      "AIADMK",
       "BJP",
       "DMK",
       "INC",
-      "PMK",
       "TVK"
     ],
     "topics": [
       "Assembly, Courts & Policy",
       "Centre–State Relations",
+      "Education & NEET",
       "Elections",
-      "Government & Administration"
+      "Government & Administration",
+      "Infrastructure & Economy",
+      "Political Parties"
     ],
     "districts": [
       "Chennai",
-      "Cuddalore",
+      "Erode",
       "Kallakurichi",
-      "Kanniyakumari",
-      "Madurai"
+      "Madurai",
+      "Ramanathapuram",
+      "Tiruvannamalai"
     ],
-    "json_path": "archive/2026/12/2026-12-07-morning.json",
-    "md_path": "archive/2026/12/2026-12-07-morning.md",
-    "url": "edition.html?id=2026-12-07-morning"
+    "json_path": "archive/2026/12/2026-12-08-morning.json",
+    "md_path": "archive/2026/12/2026-12-08-morning.md",
+    "url": "edition.html?id=2026-12-08-morning"
   },
   "evening": {
     "edition_id": "2026-12-07-evening",
