@@ -1,7 +1,7 @@
 {
-  "last_updated_ist": "2026-12-09T17:11:29.031500+05:30",
+  "last_updated_ist": "2026-12-10T08:51:52.700895+05:30",
   "system_status": "operational",
-  "status_message": "Last published — Evening: 2026-12-09T05:13:05.052535+05:30; Morning: 2026-12-09T17:11:29.031500+05:30.",
+  "status_message": "Last published — Evening: 2026-12-10T08:51:52.700895+05:30; Morning: 2026-12-09T17:11:29.031500+05:30.",
   "morning": {
     "edition_id": "2026-12-09-morning",
     "title": "Tamil Nadu Politics – Morning Brief – 9 December 2026",
@@ -47,47 +47,49 @@
     "url": "edition.html?id=2026-12-09-morning"
   },
   "evening": {
-    "edition_id": "2026-12-08-evening",
-    "title": "Tamil Nadu Politics – Evening Brief – 8 December 2026",
-    "date": "2026-12-08",
+    "edition_id": "2026-12-09-evening",
+    "title": "Tamil Nadu Politics – Evening Brief – 9 December 2026",
+    "date": "2026-12-09",
     "edition_type": "evening",
     "is_test_sample": false,
     "status": "published_delayed",
-    "scheduled_time_ist": "2026-12-08T18:00:00+05:30",
-    "generated_at_ist": "2026-12-09T05:13:05.052242+05:30",
-    "published_at_ist": "2026-12-09T05:13:05.052535+05:30",
-    "coverage_start_ist": "2026-12-08T06:00:00+05:30",
-    "coverage_end_ist": "2026-12-08T18:00:00+05:30",
+    "scheduled_time_ist": "2026-12-09T18:00:00+05:30",
+    "generated_at_ist": "2026-12-10T08:51:52.700620+05:30",
+    "published_at_ist": "2026-12-10T08:51:52.700895+05:30",
+    "coverage_start_ist": "2026-12-09T06:00:00+05:30",
+    "coverage_end_ist": "2026-12-09T18:00:00+05:30",
     "reading_time_minutes": 10,
     "word_count": 1500,
-    "headline": "Madras High Court Directs Live Capture of Escaped Vandalur Tiger Amid Intense Political and Legal Confrontations Across Tamil Nadu",
-    "big_picture_excerpt": "- Madras High Court Orders Live Capture of Escaped Vandalur Tiger T-37 and Restricts Lethal Force\n- AIADMK General Secretary Edappadi K. Palaniswami Demands Special Assembly Session to Ratify Delimitation Bill\n- DMK Escalates Pressure on TVK Government, Demanding Arrest of Deputy Speaker Over Alleged Assault",
+    "headline": "Delimitation Debate Fractures Alliance Narratives as VCK Critiques DMK Strategy and TVK Faces Judicial Scrutiny",
+    "big_picture_excerpt": "- VCK President Questions DMK Strategy on Delimitation Amid Statewide Explanatory Meetings\n- Madras High Court Rebukes Singers for Praising CM Vijay at Lord Murugan Temple Event\n- AIADMK Challenges TVK Government Denials with Official Orders on Astrologer Appointment",
     "parties": [
       "AIADMK",
       "BJP",
       "DMK",
-      "INC",
+      "MDMK",
       "TVK",
       "VCK"
     ],
     "topics": [
       "Assembly, Courts & Policy",
       "Centre–State Relations",
-      "Education & NEET",
       "Elections",
       "Government & Administration",
       "Infrastructure & Economy",
+      "Political Parties",
       "Public Protests & Labour"
     ],
     "districts": [
       "Chennai",
+      "Cuddalore",
       "Erode",
-      "Kallakurichi",
       "Madurai",
-      "Tiruvannamalai"
+      "Salem",
+      "Thoothukudi",
+      "Vellore"
     ],
-    "json_path": "archive/2026/12/2026-12-08-evening.json",
-    "md_path": "archive/2026/12/2026-12-08-evening.md",
-    "url": "edition.html?id=2026-12-08-evening"
+    "json_path": "archive/2026/12/2026-12-09-evening.json",
+    "md_path": "archive/2026/12/2026-12-09-evening.md",
+    "url": "edition.html?id=2026-12-09-evening"
   }
 }
