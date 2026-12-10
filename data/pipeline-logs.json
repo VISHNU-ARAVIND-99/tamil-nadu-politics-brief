@@ -1,6 +1,19 @@
 {
   "runs": [
     {
+      "run_id": "run-2026-12-10-morning-1796913219",
+      "edition_id": "2026-12-10-morning",
+      "timestamp_ist": "2026-12-10T20:07:41.492710+05:30",
+      "status": "published_delayed",
+      "sources_checked": 14,
+      "raw_items_collected": 439,
+      "clusters_verified": 116,
+      "duration_seconds": 242.36,
+      "ai_provider": "gemini:gemini-3.5-flash",
+      "tokens_used": 16931,
+      "notes": "Saved to archive/2026/12/2026-12-10-morning.json"
+    },
+    {
       "run_id": "run-2026-12-09-evening-1796872629",
       "edition_id": "2026-12-09-evening",
       "timestamp_ist": "2026-12-10T08:51:52.700804+05:30",
@@ -1286,19 +1299,6 @@
       "ai_provider": "fallback:quiet_window",
       "tokens_used": 0,
       "notes": "Saved to archive/2026/11/2026-11-01-morning.json"
-    },
-    {
-      "run_id": "run-2026-10-31-evening-1793469403",
-      "edition_id": "2026-10-31-evening",
-      "timestamp_ist": "2026-10-31T23:29:21.229074+05:30",
-      "status": "published_delayed",
-      "sources_checked": 16,
-      "raw_items_collected": 81,
-      "clusters_verified": 30,
-      "duration_seconds": 157.52,
-      "ai_provider": "fallback:HTTP Error 404: Not Found",
-      "tokens_used": 0,
-      "notes": "Saved to archive/2026/10/2026-10-31-evening.json"
     }
   ]
 }
