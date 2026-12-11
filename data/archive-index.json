@@ -1,7 +1,46 @@
 {
-  "total_editions": 80,
-  "last_updated_ist": "2026-12-11T11:33:07.285304+05:30",
+  "total_editions": 81,
+  "last_updated_ist": "2026-12-11T12:10:32.132994+05:30",
   "editions": [
+    {
+      "edition_id": "2026-12-11-evening",
+      "title": "Tamil Nadu Politics – Evening Brief – 11 December 2026",
+      "date": "2026-12-11",
+      "edition_type": "evening",
+      "is_test_sample": false,
+      "status": "published",
+      "published_at_ist": "2026-12-11T12:10:32.132994+05:30",
+      "coverage_start_ist": "2026-12-11T06:00:00+05:30",
+      "coverage_end_ist": "2026-12-11T18:00:00+05:30",
+      "coverage_window": "2026-12-11T06:00:00+05:30 to 2026-12-11T18:00:00+05:30",
+      "reading_time_minutes": 10,
+      "headline": "Madras High Court Grants Conditional Bail to Former Minister Anbil Mahesh in Rs 100 Crore School Scam",
+      "summary_text": "- Madras High Court Grants Conditional Bail to Former DMK Minister Anbil Mahesh",
+      "parties": [
+        "AIADMK",
+        "DMK",
+        "TVK"
+      ],
+      "topics": [
+        "Assembly, Courts & Policy",
+        "Centre–State Relations",
+        "Education & NEET",
+        "Elections",
+        "Government & Administration",
+        "Infrastructure & Economy",
+        "Political Parties",
+        "Public Protests & Labour"
+      ],
+      "districts": [
+        "Chennai",
+        "Madurai",
+        "Ramanathapuram",
+        "Theni",
+        "Tiruvarur"
+      ],
+      "url": "edition.html?id=2026-12-11-evening",
+      "json_path": "archive/2026/12/2026-12-11-evening.json"
+    },
     {
       "edition_id": "2026-12-10-evening",
       "title": "Tamil Nadu Politics – Evening Brief – 10 December 2026",
