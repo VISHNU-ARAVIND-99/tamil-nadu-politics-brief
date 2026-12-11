@@ -1,7 +1,44 @@
 {
-  "total_editions": 82,
-  "last_updated_ist": "2026-12-11T20:53:00.491406+05:30",
+  "total_editions": 83,
+  "last_updated_ist": "2026-12-12T00:13:46.827432+05:30",
   "editions": [
+    {
+      "edition_id": "2026-12-12-morning",
+      "title": "Tamil Nadu Politics – Morning Brief – 12 December 2026",
+      "date": "2026-12-12",
+      "edition_type": "morning",
+      "is_test_sample": false,
+      "status": "published",
+      "published_at_ist": "2026-12-12T00:13:46.827432+05:30",
+      "coverage_start_ist": "2026-12-11T18:00:00+05:30",
+      "coverage_end_ist": "2026-12-12T06:00:00+05:30",
+      "coverage_window": "2026-12-11T18:00:00+05:30 to 2026-12-12T06:00:00+05:30",
+      "reading_time_minutes": 10,
+      "headline": "DVAC Files Chargesheets Against SP Velumani as Political Tensions Peak Over Chief Minister Vijay's Governance",
+      "summary_text": "- DVAC Files Two Chargesheets Against Former Minister S.P. Velumani in ₹98 Crore Tender Graft Case\n- Stalin Slams Chief Minister Vijay Over Governance Deficits While Congress Questions Silence on Key Issues",
+      "parties": [
+        "AIADMK",
+        "BJP",
+        "DMK",
+        "INC",
+        "TVK"
+      ],
+      "topics": [
+        "Assembly, Courts & Policy",
+        "Centre–State Relations",
+        "Elections",
+        "Government & Administration",
+        "Political Parties"
+      ],
+      "districts": [
+        "Chennai",
+        "Cuddalore",
+        "Sivaganga",
+        "Thoothukudi"
+      ],
+      "url": "edition.html?id=2026-12-12-morning",
+      "json_path": "archive/2026/12/2026-12-12-morning.json"
+    },
     {
       "edition_id": "2026-12-11-evening",
       "title": "Tamil Nadu Politics – Evening Brief – 11 December 2026",
