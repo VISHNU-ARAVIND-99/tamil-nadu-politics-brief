@@ -1,46 +1,52 @@
 {
-  "last_updated_ist": "2026-12-12T12:05:36.195022+05:30",
+  "last_updated_ist": "2026-12-13T19:05:48.869146+05:30",
   "system_status": "operational",
-  "status_message": "Last published — Evening: 2026-12-12T12:05:36.195022+05:30; Morning: 2026-12-12T00:13:46.827432+05:30.",
+  "status_message": "Last published — Evening: 2026-12-12T12:05:36.195022+05:30; Morning: 2026-12-13T19:05:48.869146+05:30.",
   "morning": {
-    "edition_id": "2026-12-12-morning",
-    "title": "Tamil Nadu Politics – Morning Brief – 12 December 2026",
-    "date": "2026-12-12",
+    "edition_id": "2026-12-13-morning",
+    "title": "Tamil Nadu Politics – Morning Brief – 13 December 2026",
+    "date": "2026-12-13",
     "edition_type": "morning",
     "is_test_sample": false,
-    "status": "published",
-    "scheduled_time_ist": "2026-12-12T06:00:00+05:30",
-    "generated_at_ist": "2026-12-12T00:13:46.827174+05:30",
-    "published_at_ist": "2026-12-12T00:13:46.827432+05:30",
-    "coverage_start_ist": "2026-12-11T18:00:00+05:30",
-    "coverage_end_ist": "2026-12-12T06:00:00+05:30",
+    "status": "published_delayed",
+    "scheduled_time_ist": "2026-12-13T06:00:00+05:30",
+    "generated_at_ist": "2026-12-13T19:05:48.868815+05:30",
+    "published_at_ist": "2026-12-13T19:05:48.869146+05:30",
+    "coverage_start_ist": "2026-12-12T18:00:00+05:30",
+    "coverage_end_ist": "2026-12-13T06:00:00+05:30",
     "reading_time_minutes": 10,
     "word_count": 1500,
-    "headline": "DVAC Files Chargesheets Against SP Velumani as Political Tensions Peak Over Chief Minister Vijay's Governance",
-    "big_picture_excerpt": "- DVAC Files Two Chargesheets Against Former Minister S.P. Velumani in ₹98 Crore Tender Graft Case\n- Stalin Slams Chief Minister Vijay Over Governance Deficits While Congress Questions Silence on Key Issues",
+    "headline": "Delimitation Row Erupts as Rahul Gandhi Alleges DMK Betrayal While Stalin Fires Back Defending Tamil Nadu’s Parliamentary Share",
+    "big_picture_excerpt": "- Rahul Gandhi Slams Delimitation and DMK’s Stance as 'Betrayal of Tamils'; Stalin Fires Back Defending 59-Seat Compromise\n- Madras High Court Stays Arrest of DMK MLA and Questions Police Priorities Regarding Freedom of Speech",
     "parties": [
       "AIADMK",
       "BJP",
       "DMK",
-      "INC",
-      "TVK"
+      "Left Parties",
+      "MDMK",
+      "PMK",
+      "TVK",
+      "VCK"
     ],
     "topics": [
+      "Agriculture & Water",
       "Assembly, Courts & Policy",
       "Centre–State Relations",
       "Elections",
       "Government & Administration",
+      "Infrastructure & Economy",
       "Political Parties"
     ],
     "districts": [
       "Chennai",
       "Cuddalore",
-      "Sivaganga",
-      "Thoothukudi"
+      "Tenkasi",
+      "Tiruvallur",
+      "Viluppuram"
     ],
-    "json_path": "archive/2026/12/2026-12-12-morning.json",
-    "md_path": "archive/2026/12/2026-12-12-morning.md",
-    "url": "edition.html?id=2026-12-12-morning"
+    "json_path": "archive/2026/12/2026-12-13-morning.json",
+    "md_path": "archive/2026/12/2026-12-13-morning.md",
+    "url": "edition.html?id=2026-12-13-morning"
   },
   "evening": {
     "edition_id": "2026-12-12-evening",
