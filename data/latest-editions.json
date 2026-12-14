@@ -1,7 +1,7 @@
 {
-  "last_updated_ist": "2026-12-13T19:05:48.869146+05:30",
+  "last_updated_ist": "2026-12-14T09:23:31.237729+05:30",
   "system_status": "operational",
-  "status_message": "Last published — Evening: 2026-12-12T12:05:36.195022+05:30; Morning: 2026-12-13T19:05:48.869146+05:30.",
+  "status_message": "Last published — Evening: 2026-12-14T09:23:31.237729+05:30; Morning: 2026-12-13T19:05:48.869146+05:30.",
   "morning": {
     "edition_id": "2026-12-13-morning",
     "title": "Tamil Nadu Politics – Morning Brief – 13 December 2026",
@@ -49,47 +49,47 @@
     "url": "edition.html?id=2026-12-13-morning"
   },
   "evening": {
-    "edition_id": "2026-12-12-evening",
-    "title": "Tamil Nadu Politics – Evening Brief – 12 December 2026",
-    "date": "2026-12-12",
+    "edition_id": "2026-12-13-evening",
+    "title": "Tamil Nadu Politics – Evening Brief – 13 December 2026",
+    "date": "2026-12-13",
     "edition_type": "evening",
     "is_test_sample": false,
-    "status": "published",
-    "scheduled_time_ist": "2026-12-12T18:00:00+05:30",
-    "generated_at_ist": "2026-12-12T12:05:36.194731+05:30",
-    "published_at_ist": "2026-12-12T12:05:36.195022+05:30",
-    "coverage_start_ist": "2026-12-12T06:00:00+05:30",
-    "coverage_end_ist": "2026-12-12T18:00:00+05:30",
+    "status": "published_delayed",
+    "scheduled_time_ist": "2026-12-13T18:00:00+05:30",
+    "generated_at_ist": "2026-12-14T09:23:31.237447+05:30",
+    "published_at_ist": "2026-12-14T09:23:31.237729+05:30",
+    "coverage_start_ist": "2026-12-13T06:00:00+05:30",
+    "coverage_end_ist": "2026-12-13T18:00:00+05:30",
     "reading_time_minutes": 10,
     "word_count": 1500,
-    "headline": "INDIA Bloc Flags Delimitation Threat as High Court Intervenes in Vandalur Tiger Search Operations",
-    "big_picture_excerpt": "- INDIA Bloc to Organize Statewide Seminar on December 14 Against Centre's Delimitation Exercise\n- Madras High Court Clarifies Tiger Hunt Directive While Search Enters Eighth Day in Vandalur",
+    "headline": "Rahul Gandhi Assails DMK on Parliamentary Delimitation as Chief Minister Stalin Dismisses Remarks as Broken Record",
+    "big_picture_excerpt": "- Rahul Gandhi Slams DMK's Delimitation Stance as Betrayal of Tamils, Prompting Sharp Retaliation from Chief Minister Stalin",
     "parties": [
+      "AIADMK",
       "BJP",
       "DMK",
-      "INC",
-      "Left Parties",
       "MDMK",
-      "TVK",
-      "VCK"
+      "TVK"
     ],
     "topics": [
+      "Agriculture & Water",
       "Assembly, Courts & Policy",
       "Centre–State Relations",
       "Education & NEET",
       "Elections",
       "Government & Administration",
-      "Political Parties"
+      "Public Protests & Labour"
     ],
     "districts": [
       "Chennai",
-      "Coimbatore",
-      "Kancheepuram",
-      "Madurai",
-      "Thanjavur"
+      "Cuddalore",
+      "Nilgiris",
+      "Sivaganga",
+      "Tiruvallur",
+      "Viluppuram"
     ],
-    "json_path": "archive/2026/12/2026-12-12-evening.json",
-    "md_path": "archive/2026/12/2026-12-12-evening.md",
-    "url": "edition.html?id=2026-12-12-evening"
+    "json_path": "archive/2026/12/2026-12-13-evening.json",
+    "md_path": "archive/2026/12/2026-12-13-evening.md",
+    "url": "edition.html?id=2026-12-13-evening"
   }
 }
