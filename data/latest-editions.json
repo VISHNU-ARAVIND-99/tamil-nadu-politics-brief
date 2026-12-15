@@ -1,55 +1,49 @@
 {
-  "last_updated_ist": "2026-12-15T15:40:18.702166+05:30",
+  "last_updated_ist": "2026-12-16T01:08:58.115242+05:30",
   "system_status": "operational",
-  "status_message": "Last published — Evening: 2026-12-15T15:40:18.702166+05:30; Morning: 2026-12-15T00:59:23.283031+05:30.",
+  "status_message": "Last published — Evening: 2026-12-15T15:40:18.702166+05:30; Morning: 2026-12-16T01:08:58.115242+05:30.",
   "morning": {
-    "edition_id": "2026-12-15-morning",
-    "title": "Tamil Nadu Politics – Morning Brief – 15 December 2026",
-    "date": "2026-12-15",
+    "edition_id": "2026-12-16-morning",
+    "title": "Tamil Nadu Politics – Morning Brief – 16 December 2026",
+    "date": "2026-12-16",
     "edition_type": "morning",
     "is_test_sample": false,
     "status": "published",
-    "scheduled_time_ist": "2026-12-15T06:00:00+05:30",
-    "generated_at_ist": "2026-12-15T00:59:23.282747+05:30",
-    "published_at_ist": "2026-12-15T00:59:23.283031+05:30",
-    "coverage_start_ist": "2026-12-14T18:00:00+05:30",
-    "coverage_end_ist": "2026-12-15T06:00:00+05:30",
+    "scheduled_time_ist": "2026-12-16T06:00:00+05:30",
+    "generated_at_ist": "2026-12-16T01:08:58.114961+05:30",
+    "published_at_ist": "2026-12-16T01:08:58.115242+05:30",
+    "coverage_start_ist": "2026-12-15T18:00:00+05:30",
+    "coverage_end_ist": "2026-12-16T06:00:00+05:30",
     "reading_time_minutes": 10,
     "word_count": 1500,
-    "headline": "INDIA Bloc Parties Condemn DMK Over Delimitation Stance as High Court Intervenes in Major State Corruption and Criminal Trials",
-    "big_picture_excerpt": "- INDIA Bloc Allies Denounce Delimitation Formula in Chennai Seminar Amid DMK's Conspicuous Absence\n- Madras High Court Seeks Responses from CBI and Former Minister Anbil Mahesh in Private School Bribery Case",
+    "headline": "Judicial Scrutiny Intensifies Over TVK-DMK Rivalry as Corruption Allegations and Cadre Conduct Dominate State Discourse",
+    "big_picture_excerpt": "- Madras High Court Questions Finance Minister Marie Wilson’s Role in ₹400-Crore Private School Fraud Case\n- DMK Petitions NHRC Over Alleged Assault and Humiliation of Youth by TVK Functionary in Chennai\n- Madras High Court Mandates Apology Affidavit from DMK MLA Vasantham Karthikeyan for Remarks Against CM Vijay",
     "parties": [
+      "AIADMK",
       "BJP",
-      "DMDK",
       "DMK",
       "INC",
       "Left Parties",
-      "MDMK",
-      "NTK",
-      "TVK",
-      "VCK"
+      "TVK"
     ],
     "topics": [
       "Assembly, Courts & Policy",
-      "Centre–State Relations",
       "Education & NEET",
       "Elections",
       "Government & Administration",
       "Infrastructure & Economy",
-      "Political Parties",
-      "Public Protests & Labour"
+      "Political Parties"
     ],
     "districts": [
       "Chennai",
-      "Coimbatore",
       "Cuddalore",
+      "Erode",
       "Madurai",
-      "Perambalur",
-      "Virudhunagar"
+      "Tiruvannamalai"
     ],
-    "json_path": "archive/2026/12/2026-12-15-morning.json",
-    "md_path": "archive/2026/12/2026-12-15-morning.md",
-    "url": "edition.html?id=2026-12-15-morning"
+    "json_path": "archive/2026/12/2026-12-16-morning.json",
+    "md_path": "archive/2026/12/2026-12-16-morning.md",
+    "url": "edition.html?id=2026-12-16-morning"
   },
   "evening": {
     "edition_id": "2026-12-15-evening",

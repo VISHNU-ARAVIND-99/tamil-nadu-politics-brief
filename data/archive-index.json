@@ -1,7 +1,47 @@
 {
-  "total_editions": 89,
-  "last_updated_ist": "2026-12-15T15:40:18.702166+05:30",
+  "total_editions": 90,
+  "last_updated_ist": "2026-12-16T01:08:58.115242+05:30",
   "editions": [
+    {
+      "edition_id": "2026-12-16-morning",
+      "title": "Tamil Nadu Politics – Morning Brief – 16 December 2026",
+      "date": "2026-12-16",
+      "edition_type": "morning",
+      "is_test_sample": false,
+      "status": "published",
+      "published_at_ist": "2026-12-16T01:08:58.115242+05:30",
+      "coverage_start_ist": "2026-12-15T18:00:00+05:30",
+      "coverage_end_ist": "2026-12-16T06:00:00+05:30",
+      "coverage_window": "2026-12-15T18:00:00+05:30 to 2026-12-16T06:00:00+05:30",
+      "reading_time_minutes": 10,
+      "headline": "Judicial Scrutiny Intensifies Over TVK-DMK Rivalry as Corruption Allegations and Cadre Conduct Dominate State Discourse",
+      "summary_text": "- Madras High Court Questions Finance Minister Marie Wilson’s Role in ₹400-Crore Private School Fraud Case\n- DMK Petitions NHRC Over Alleged Assault and Humiliation of Youth by TVK Functionary in Chennai\n- Madras High Court Mandates Apology Affidavit from DMK MLA Vasantham Karthikeyan for Remarks Against CM Vijay",
+      "parties": [
+        "AIADMK",
+        "BJP",
+        "DMK",
+        "INC",
+        "Left Parties",
+        "TVK"
+      ],
+      "topics": [
+        "Assembly, Courts & Policy",
+        "Education & NEET",
+        "Elections",
+        "Government & Administration",
+        "Infrastructure & Economy",
+        "Political Parties"
+      ],
+      "districts": [
+        "Chennai",
+        "Cuddalore",
+        "Erode",
+        "Madurai",
+        "Tiruvannamalai"
+      ],
+      "url": "edition.html?id=2026-12-16-morning",
+      "json_path": "archive/2026/12/2026-12-16-morning.json"
+    },
     {
       "edition_id": "2026-12-15-evening",
       "title": "Tamil Nadu Politics – Evening Brief – 15 December 2026",
