@@ -1,7 +1,46 @@
 {
-  "total_editions": 90,
-  "last_updated_ist": "2026-12-16T01:08:58.115242+05:30",
+  "total_editions": 91,
+  "last_updated_ist": "2026-12-16T12:06:34.529937+05:30",
   "editions": [
+    {
+      "edition_id": "2026-12-16-evening",
+      "title": "Tamil Nadu Politics – Evening Brief – 16 December 2026",
+      "date": "2026-12-16",
+      "edition_type": "evening",
+      "is_test_sample": false,
+      "status": "published",
+      "published_at_ist": "2026-12-16T12:06:34.529937+05:30",
+      "coverage_start_ist": "2026-12-16T06:00:00+05:30",
+      "coverage_end_ist": "2026-12-16T18:00:00+05:30",
+      "coverage_window": "2026-12-16T06:00:00+05:30 to 2026-12-16T18:00:00+05:30",
+      "reading_time_minutes": 10,
+      "headline": "Madras High Court Intervenes in High-Profile Political Harassment Cases as DMK and TVK Clash Over Governance Transparency",
+      "summary_text": "- Madras High Court Grants Conditional Bail to TVK MLA in IAS Officer Harassment Case\n- DMK MLA Directed to File Apology Affidavit for Derogatory Remarks Against CM Vijay\n- TVK Functionary Expelled and Arrested Following Abuse of Dalit Employee in Gingee",
+      "parties": [
+        "AIADMK",
+        "DMK",
+        "MDMK",
+        "NTK",
+        "TVK"
+      ],
+      "topics": [
+        "Assembly, Courts & Policy",
+        "Elections",
+        "Government & Administration",
+        "Political Parties"
+      ],
+      "districts": [
+        "Chennai",
+        "Kallakurichi",
+        "Madurai",
+        "Namakkal",
+        "Thoothukudi",
+        "Tirunelveli",
+        "Tiruppur"
+      ],
+      "url": "edition.html?id=2026-12-16-evening",
+      "json_path": "archive/2026/12/2026-12-16-evening.json"
+    },
     {
       "edition_id": "2026-12-16-morning",
       "title": "Tamil Nadu Politics – Morning Brief – 16 December 2026",
