@@ -1,6 +1,19 @@
 {
   "runs": [
     {
+      "run_id": "run-2026-12-17-evening-1797530233",
+      "edition_id": "2026-12-17-evening",
+      "timestamp_ist": "2026-12-17T23:30:27.687470+05:30",
+      "status": "published_delayed",
+      "sources_checked": 14,
+      "raw_items_collected": 358,
+      "clusters_verified": 129,
+      "duration_seconds": 194.16,
+      "ai_provider": "gemini:gemini-3.1-flash-lite-preview",
+      "tokens_used": 11557,
+      "notes": "Saved to archive/2026/12/2026-12-17-evening.json"
+    },
+    {
       "run_id": "run-2026-12-17-morning-1797487325",
       "edition_id": "2026-12-17-morning",
       "timestamp_ist": "2026-12-17T11:33:52.243267+05:30",
@@ -1286,19 +1299,6 @@
       "ai_provider": "inshorts_extractive:HTTP Error 404: Not Found",
       "tokens_used": 0,
       "notes": "Saved to archive/2026/11/2026-11-01-evening.json"
-    },
-    {
-      "run_id": "run-2026-10-31-morning-1793536226",
-      "edition_id": "2026-10-31-morning",
-      "timestamp_ist": "2026-11-01T18:01:15.128220+05:30",
-      "status": "published_delayed",
-      "sources_checked": 14,
-      "raw_items_collected": 84,
-      "clusters_verified": 33,
-      "duration_seconds": 48.24,
-      "ai_provider": "inshorts_extractive:HTTP Error 404: Not Found",
-      "tokens_used": 0,
-      "notes": "Saved to archive/2026/10/2026-10-31-morning.json"
     }
   ]
 }

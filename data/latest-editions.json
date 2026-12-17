@@ -1,7 +1,7 @@
 {
-  "last_updated_ist": "2026-12-17T11:33:52.243376+05:30",
+  "last_updated_ist": "2026-12-17T23:30:27.687569+05:30",
   "system_status": "operational",
-  "status_message": "Last published — Evening: 2026-12-16T12:06:34.529937+05:30; Morning: 2026-12-17T11:33:52.243376+05:30.",
+  "status_message": "Last published — Evening: 2026-12-17T23:30:27.687569+05:30; Morning: 2026-12-17T11:33:52.243376+05:30.",
   "morning": {
     "edition_id": "2026-12-17-morning",
     "title": "Tamil Nadu Politics – Morning Brief – 17 December 2026",
@@ -47,45 +47,43 @@
     "url": "edition.html?id=2026-12-17-morning"
   },
   "evening": {
-    "edition_id": "2026-12-16-evening",
-    "title": "Tamil Nadu Politics – Evening Brief – 16 December 2026",
-    "date": "2026-12-16",
+    "edition_id": "2026-12-17-evening",
+    "title": "Tamil Nadu Politics – Evening Brief – 17 December 2026",
+    "date": "2026-12-17",
     "edition_type": "evening",
     "is_test_sample": false,
-    "status": "published",
-    "scheduled_time_ist": "2026-12-16T18:00:00+05:30",
-    "generated_at_ist": "2026-12-16T12:06:34.529685+05:30",
-    "published_at_ist": "2026-12-16T12:06:34.529937+05:30",
-    "coverage_start_ist": "2026-12-16T06:00:00+05:30",
-    "coverage_end_ist": "2026-12-16T18:00:00+05:30",
+    "status": "published_delayed",
+    "scheduled_time_ist": "2026-12-17T18:00:00+05:30",
+    "generated_at_ist": "2026-12-17T23:30:27.687278+05:30",
+    "published_at_ist": "2026-12-17T23:30:27.687569+05:30",
+    "coverage_start_ist": "2026-12-17T06:00:00+05:30",
+    "coverage_end_ist": "2026-12-17T18:00:00+05:30",
     "reading_time_minutes": 10,
     "word_count": 1500,
-    "headline": "Madras High Court Intervenes in High-Profile Political Harassment Cases as DMK and TVK Clash Over Governance Transparency",
-    "big_picture_excerpt": "- Madras High Court Grants Conditional Bail to TVK MLA in IAS Officer Harassment Case\n- DMK MLA Directed to File Apology Affidavit for Derogatory Remarks Against CM Vijay\n- TVK Functionary Expelled and Arrested Following Abuse of Dalit Employee in Gingee",
+    "headline": "Corruption Allegations and Land Disputes Rock Chief Minister Vijay’s Administration",
+    "big_picture_excerpt": "- Madras High Court Scrutinizes Expedited Approval of CM Vijay’s Porur Property",
     "parties": [
       "AIADMK",
+      "BJP",
       "DMK",
-      "MDMK",
+      "Left Parties",
       "NTK",
-      "TVK"
+      "TVK",
+      "VCK"
     ],
     "topics": [
       "Assembly, Courts & Policy",
+      "Centre–State Relations",
       "Elections",
       "Government & Administration",
       "Political Parties"
     ],
     "districts": [
       "Chennai",
-      "Kallakurichi",
-      "Madurai",
-      "Namakkal",
-      "Thoothukudi",
-      "Tirunelveli",
-      "Tiruppur"
+      "Nilgiris"
     ],
-    "json_path": "archive/2026/12/2026-12-16-evening.json",
-    "md_path": "archive/2026/12/2026-12-16-evening.md",
-    "url": "edition.html?id=2026-12-16-evening"
+    "json_path": "archive/2026/12/2026-12-17-evening.json",
+    "md_path": "archive/2026/12/2026-12-17-evening.md",
+    "url": "edition.html?id=2026-12-17-evening"
   }
 }
