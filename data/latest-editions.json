@@ -1,49 +1,50 @@
 {
-  "last_updated_ist": "2026-12-16T12:06:34.529937+05:30",
+  "last_updated_ist": "2026-12-17T11:33:52.243376+05:30",
   "system_status": "operational",
-  "status_message": "Last published — Evening: 2026-12-16T12:06:34.529937+05:30; Morning: 2026-12-16T01:08:58.115242+05:30.",
+  "status_message": "Last published — Evening: 2026-12-16T12:06:34.529937+05:30; Morning: 2026-12-17T11:33:52.243376+05:30.",
   "morning": {
-    "edition_id": "2026-12-16-morning",
-    "title": "Tamil Nadu Politics – Morning Brief – 16 December 2026",
-    "date": "2026-12-16",
+    "edition_id": "2026-12-17-morning",
+    "title": "Tamil Nadu Politics – Morning Brief – 17 December 2026",
+    "date": "2026-12-17",
     "edition_type": "morning",
     "is_test_sample": false,
-    "status": "published",
-    "scheduled_time_ist": "2026-12-16T06:00:00+05:30",
-    "generated_at_ist": "2026-12-16T01:08:58.114961+05:30",
-    "published_at_ist": "2026-12-16T01:08:58.115242+05:30",
-    "coverage_start_ist": "2026-12-15T18:00:00+05:30",
-    "coverage_end_ist": "2026-12-16T06:00:00+05:30",
+    "status": "published_delayed",
+    "scheduled_time_ist": "2026-12-17T06:00:00+05:30",
+    "generated_at_ist": "2026-12-17T11:33:52.243110+05:30",
+    "published_at_ist": "2026-12-17T11:33:52.243376+05:30",
+    "coverage_start_ist": "2026-12-16T18:00:00+05:30",
+    "coverage_end_ist": "2026-12-17T06:00:00+05:30",
     "reading_time_minutes": 10,
     "word_count": 1500,
-    "headline": "Judicial Scrutiny Intensifies Over TVK-DMK Rivalry as Corruption Allegations and Cadre Conduct Dominate State Discourse",
-    "big_picture_excerpt": "- Madras High Court Questions Finance Minister Marie Wilson’s Role in ₹400-Crore Private School Fraud Case\n- DMK Petitions NHRC Over Alleged Assault and Humiliation of Youth by TVK Functionary in Chennai\n- Madras High Court Mandates Apology Affidavit from DMK MLA Vasantham Karthikeyan for Remarks Against CM Vijay",
+    "headline": "Madras High Court Flags Fast-Tracking of CM Vijay’s Porur Project as DMK and TVK Trade Intense Political Charges",
+    "big_picture_excerpt": "- Madras High Court Questions Fast-Tracking of CM Vijay’s Porur Commercial Project Amid 34,000 Pending TNHB Applications\n- DMK, Left Parties, and AIADMK Reject Free Mahindra Scorpio SUVs Distributed by CM Vijay to State Legislators",
     "parties": [
       "AIADMK",
       "BJP",
       "DMK",
-      "INC",
       "Left Parties",
-      "TVK"
+      "PMK",
+      "TVK",
+      "VCK"
     ],
     "topics": [
       "Assembly, Courts & Policy",
-      "Education & NEET",
+      "Centre–State Relations",
       "Elections",
       "Government & Administration",
-      "Infrastructure & Economy",
       "Political Parties"
     ],
     "districts": [
       "Chennai",
-      "Cuddalore",
-      "Erode",
+      "Coimbatore",
       "Madurai",
-      "Tiruvannamalai"
+      "Theni",
+      "Viluppuram",
+      "Virudhunagar"
     ],
-    "json_path": "archive/2026/12/2026-12-16-morning.json",
-    "md_path": "archive/2026/12/2026-12-16-morning.md",
-    "url": "edition.html?id=2026-12-16-morning"
+    "json_path": "archive/2026/12/2026-12-17-morning.json",
+    "md_path": "archive/2026/12/2026-12-17-morning.md",
+    "url": "edition.html?id=2026-12-17-morning"
   },
   "evening": {
     "edition_id": "2026-12-16-evening",

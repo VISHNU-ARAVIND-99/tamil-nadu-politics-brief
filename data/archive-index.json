@@ -1,7 +1,48 @@
 {
-  "total_editions": 91,
-  "last_updated_ist": "2026-12-16T12:06:34.529937+05:30",
+  "total_editions": 92,
+  "last_updated_ist": "2026-12-17T11:33:52.243376+05:30",
   "editions": [
+    {
+      "edition_id": "2026-12-17-morning",
+      "title": "Tamil Nadu Politics – Morning Brief – 17 December 2026",
+      "date": "2026-12-17",
+      "edition_type": "morning",
+      "is_test_sample": false,
+      "status": "published_delayed",
+      "published_at_ist": "2026-12-17T11:33:52.243376+05:30",
+      "coverage_start_ist": "2026-12-16T18:00:00+05:30",
+      "coverage_end_ist": "2026-12-17T06:00:00+05:30",
+      "coverage_window": "2026-12-16T18:00:00+05:30 to 2026-12-17T06:00:00+05:30",
+      "reading_time_minutes": 10,
+      "headline": "Madras High Court Flags Fast-Tracking of CM Vijay’s Porur Project as DMK and TVK Trade Intense Political Charges",
+      "summary_text": "- Madras High Court Questions Fast-Tracking of CM Vijay’s Porur Commercial Project Amid 34,000 Pending TNHB Applications\n- DMK, Left Parties, and AIADMK Reject Free Mahindra Scorpio SUVs Distributed by CM Vijay to State Legislators",
+      "parties": [
+        "AIADMK",
+        "BJP",
+        "DMK",
+        "Left Parties",
+        "PMK",
+        "TVK",
+        "VCK"
+      ],
+      "topics": [
+        "Assembly, Courts & Policy",
+        "Centre–State Relations",
+        "Elections",
+        "Government & Administration",
+        "Political Parties"
+      ],
+      "districts": [
+        "Chennai",
+        "Coimbatore",
+        "Madurai",
+        "Theni",
+        "Viluppuram",
+        "Virudhunagar"
+      ],
+      "url": "edition.html?id=2026-12-17-morning",
+      "json_path": "archive/2026/12/2026-12-17-morning.json"
+    },
     {
       "edition_id": "2026-12-16-evening",
       "title": "Tamil Nadu Politics – Evening Brief – 16 December 2026",
