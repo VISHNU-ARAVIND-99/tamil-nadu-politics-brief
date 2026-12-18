@@ -1,6 +1,19 @@
 {
   "runs": [
     {
+      "run_id": "run-2026-12-18-morning-1797571947",
+      "edition_id": "2026-12-18-morning",
+      "timestamp_ist": "2026-12-18T11:03:55.412356+05:30",
+      "status": "published_delayed",
+      "sources_checked": 14,
+      "raw_items_collected": 261,
+      "clusters_verified": 90,
+      "duration_seconds": 87.85,
+      "ai_provider": "gemini:gemini-flash-lite-latest",
+      "tokens_used": 10823,
+      "notes": "Saved to archive/2026/12/2026-12-18-morning.json"
+    },
+    {
       "run_id": "run-2026-12-17-evening-1797530233",
       "edition_id": "2026-12-17-evening",
       "timestamp_ist": "2026-12-17T23:30:27.687470+05:30",
@@ -1284,19 +1297,6 @@
       "clusters_verified": 22,
       "duration_seconds": 233.22,
       "ai_provider": "inshorts_extractive:HTTP Error 404: Not Found - {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"models/gemini-1.5-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.\",\n    \"s",
-      "tokens_used": 0,
-      "notes": "Saved to archive/2026/11/2026-11-01-evening.json"
-    },
-    {
-      "run_id": "run-2026-11-01-evening-1793537156",
-      "edition_id": "2026-11-01-evening",
-      "timestamp_ist": "2026-11-01T18:18:13.290156+05:30",
-      "status": "published",
-      "sources_checked": 14,
-      "raw_items_collected": 96,
-      "clusters_verified": 21,
-      "duration_seconds": 136.3,
-      "ai_provider": "inshorts_extractive:HTTP Error 404: Not Found",
       "tokens_used": 0,
       "notes": "Saved to archive/2026/11/2026-11-01-evening.json"
     }

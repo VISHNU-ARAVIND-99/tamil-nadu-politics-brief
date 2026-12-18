@@ -1,7 +1,46 @@
 {
-  "total_editions": 93,
-  "last_updated_ist": "2026-12-17T23:30:27.687569+05:30",
+  "total_editions": 94,
+  "last_updated_ist": "2026-12-18T11:03:55.412453+05:30",
   "editions": [
+    {
+      "edition_id": "2026-12-18-morning",
+      "title": "Tamil Nadu Politics – Morning Brief – 18 December 2026",
+      "date": "2026-12-18",
+      "edition_type": "morning",
+      "is_test_sample": false,
+      "status": "published_delayed",
+      "published_at_ist": "2026-12-18T11:03:55.412453+05:30",
+      "coverage_start_ist": "2026-12-17T18:00:00+05:30",
+      "coverage_end_ist": "2026-12-18T06:00:00+05:30",
+      "coverage_window": "2026-12-17T18:00:00+05:30 to 2026-12-18T06:00:00+05:30",
+      "reading_time_minutes": 10,
+      "headline": "Madras High Court Issues Stern Warning Over Imposition of President's Rule as Opposition Corner Chief Minister Vijay on Porur Land Row",
+      "summary_text": "- Madras High Court Warns of President's Rule and CRPF Deployment Over Non-Compliance of Judicial Orders\n- DMK and AIADMK Mount Fierce Offensive Against Chief Minister Vijay Over Porur Land Allocation Row",
+      "parties": [
+        "AIADMK",
+        "BJP",
+        "DMK",
+        "INC",
+        "Left Parties",
+        "NTK",
+        "TVK"
+      ],
+      "topics": [
+        "Assembly, Courts & Policy",
+        "Centre–State Relations",
+        "Elections",
+        "Government & Administration",
+        "Political Parties",
+        "Public Protests & Labour"
+      ],
+      "districts": [
+        "Chennai",
+        "Cuddalore",
+        "Kallakurichi"
+      ],
+      "url": "edition.html?id=2026-12-18-morning",
+      "json_path": "archive/2026/12/2026-12-18-morning.json"
+    },
     {
       "edition_id": "2026-12-17-evening",
       "title": "Tamil Nadu Politics – Evening Brief – 17 December 2026",
