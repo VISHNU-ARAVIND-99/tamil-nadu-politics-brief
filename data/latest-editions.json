@@ -1,45 +1,47 @@
 {
-  "last_updated_ist": "2026-12-20T22:57:24.598267+05:30",
+  "last_updated_ist": "2026-12-21T11:22:24.884943+05:30",
   "system_status": "operational",
-  "status_message": "Last published — Evening: 2026-12-20T22:57:24.598267+05:30; Morning: 2026-12-20T10:44:57.357839+05:30.",
+  "status_message": "Last published — Evening: 2026-12-20T22:57:24.598267+05:30; Morning: 2026-12-21T11:22:24.884943+05:30.",
   "morning": {
-    "edition_id": "2026-12-20-morning",
-    "title": "Tamil Nadu Politics – Morning Brief – 20 December 2026",
-    "date": "2026-12-20",
+    "edition_id": "2026-12-21-morning",
+    "title": "Tamil Nadu Politics – Morning Brief – 21 December 2026",
+    "date": "2026-12-21",
     "edition_type": "morning",
     "is_test_sample": false,
     "status": "published_delayed",
-    "scheduled_time_ist": "2026-12-20T06:00:00+05:30",
-    "generated_at_ist": "2026-12-20T10:44:57.357563+05:30",
-    "published_at_ist": "2026-12-20T10:44:57.357839+05:30",
-    "coverage_start_ist": "2026-12-19T18:00:00+05:30",
-    "coverage_end_ist": "2026-12-20T06:00:00+05:30",
+    "scheduled_time_ist": "2026-12-21T06:00:00+05:30",
+    "generated_at_ist": "2026-12-21T11:22:24.884662+05:30",
+    "published_at_ist": "2026-12-21T11:22:24.884943+05:30",
+    "coverage_start_ist": "2026-12-20T18:00:00+05:30",
+    "coverage_end_ist": "2026-12-21T06:00:00+05:30",
     "reading_time_minutes": 10,
     "word_count": 1500,
-    "headline": "Chief Minister Vijay Orders Housing Relief for Kolathur Evictees Amidst Rising Political Tensions",
-    "big_picture_excerpt": "- Chief Minister Vijay Orders Temporary Housing for Kolathur Evictees",
+    "headline": "Madras High Court Bars HR&CE Staff Salary Payments From Temple Funds as Political Shockwaves Redraw Tamil Nadu's Electoral Dynamics",
+    "big_picture_excerpt": "- Madras High Court Restrains Tamil Nadu Government from Financing HR&CE Staff Salaries via Temple Funds\n- Political Backlash Escalates After AIADMK Leader Sellur Raju Criticizes TN Minister Keerthana's Attire",
     "parties": [
       "AIADMK",
       "BJP",
       "DMK",
-      "MDMK",
       "TVK"
     ],
     "topics": [
+      "Agriculture & Water",
       "Assembly, Courts & Policy",
+      "Centre–State Relations",
       "Education & NEET",
       "Elections",
       "Government & Administration",
-      "Political Parties"
+      "Infrastructure & Economy",
+      "Public Protests & Labour"
     ],
     "districts": [
+      "Chengalpattu",
       "Chennai",
-      "Madurai",
-      "Tiruvannamalai"
+      "Nagapattinam"
     ],
-    "json_path": "archive/2026/12/2026-12-20-morning.json",
-    "md_path": "archive/2026/12/2026-12-20-morning.md",
-    "url": "edition.html?id=2026-12-20-morning"
+    "json_path": "archive/2026/12/2026-12-21-morning.json",
+    "md_path": "archive/2026/12/2026-12-21-morning.md",
+    "url": "edition.html?id=2026-12-21-morning"
   },
   "evening": {
     "edition_id": "2026-12-20-evening",
