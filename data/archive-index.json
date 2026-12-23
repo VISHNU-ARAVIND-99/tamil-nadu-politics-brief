@@ -1,7 +1,60 @@
 {
-  "total_editions": 104,
-  "last_updated_ist": "2026-12-23T11:43:32.881862+05:30",
+  "total_editions": 105,
+  "last_updated_ist": "2026-12-24T00:38:32.098147+05:30",
   "editions": [
+    {
+      "edition_id": "2026-12-23-evening",
+      "title": "Tamil Nadu Politics – Evening Brief – 23 December 2026",
+      "date": "2026-12-23",
+      "edition_type": "evening",
+      "is_test_sample": false,
+      "status": "published_delayed",
+      "published_at_ist": "2026-12-24T00:38:32.098147+05:30",
+      "coverage_start_ist": "2026-12-23T06:00:00+05:30",
+      "coverage_end_ist": "2026-12-23T18:00:00+05:30",
+      "coverage_window": "2026-12-23T06:00:00+05:30 to 2026-12-23T18:00:00+05:30",
+      "reading_time_minutes": 10,
+      "headline": "Madras High Court Quashes Christian Reservation as TVK Government Declares Statewide Drought Relief",
+      "summary_text": "- TVK Government Declares 24 Districts Drought-Hit with ₹1,000 Crore Initial Relief Package\n- Madras High Court Strikes Down BC and MBC Status for Ten Christian Communities\n- Breach of Privilege Motion Filed Against Udhayanidhi Stalin Over Remarks on CM Vijay and MLA Cuthbert",
+      "parties": [
+        "BJP",
+        "DMK",
+        "INC",
+        "Left Parties",
+        "NTK",
+        "PMK",
+        "TVK"
+      ],
+      "topics": [
+        "Agriculture & Water",
+        "Assembly, Courts & Policy",
+        "Elections",
+        "Government & Administration",
+        "Political Parties",
+        "Public Protests & Labour"
+      ],
+      "districts": [
+        "Ariyalur",
+        "Chengalpattu",
+        "Chennai",
+        "Cuddalore",
+        "Dharmapuri",
+        "Erode",
+        "Kancheepuram",
+        "Kanniyakumari",
+        "Karur",
+        "Krishnagiri",
+        "Madurai",
+        "Mayiladuthurai",
+        "Nagapattinam",
+        "Thanjavur",
+        "Tiruchirappalli",
+        "Tiruvarur",
+        "Viluppuram"
+      ],
+      "url": "edition.html?id=2026-12-23-evening",
+      "json_path": "archive/2026/12/2026-12-23-evening.json"
+    },
     {
       "edition_id": "2026-12-23-morning",
       "title": "Tamil Nadu Politics – Morning Brief – 23 December 2026",
