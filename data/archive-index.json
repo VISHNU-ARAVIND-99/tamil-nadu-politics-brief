@@ -1,7 +1,44 @@
 {
-  "total_editions": 105,
-  "last_updated_ist": "2026-12-24T00:38:32.098147+05:30",
+  "total_editions": 106,
+  "last_updated_ist": "2026-12-24T11:49:54.684769+05:30",
   "editions": [
+    {
+      "edition_id": "2026-12-24-morning",
+      "title": "Tamil Nadu Politics – Morning Brief – 24 December 2026",
+      "date": "2026-12-24",
+      "edition_type": "morning",
+      "is_test_sample": false,
+      "status": "published_delayed",
+      "published_at_ist": "2026-12-24T11:49:54.684769+05:30",
+      "coverage_start_ist": "2026-12-23T18:00:00+05:30",
+      "coverage_end_ist": "2026-12-24T06:00:00+05:30",
+      "coverage_window": "2026-12-23T18:00:00+05:30 to 2026-12-24T06:00:00+05:30",
+      "reading_time_minutes": 10,
+      "headline": "Tamil Nadu Declares 24 Districts Drought-Hit, Allocates Rs 1,000 Crore as State Legal and Political Tensions Mount",
+      "summary_text": "- Tamil Nadu Declares 24 Districts Drought-Hit, Allocates Rs 1,000 Crore for Relief and Drinking Water Augmentation\n- DMK and Left Parties Press State Government to File Supreme Court Appeal Against Madras HC Verdict on Christian Reservation\n- Congress MLA Tharahai Cuthbert Files Breach of Privilege Notice Against Udhayanidhi Stalin Over Double-Entendre Remark",
+      "parties": [
+        "AIADMK",
+        "DMK",
+        "Left Parties",
+        "PMK",
+        "TVK"
+      ],
+      "topics": [
+        "Agriculture & Water",
+        "Assembly, Courts & Policy",
+        "Centre–State Relations",
+        "Elections",
+        "Government & Administration"
+      ],
+      "districts": [
+        "Chennai",
+        "Erode",
+        "Madurai",
+        "Thanjavur"
+      ],
+      "url": "edition.html?id=2026-12-24-morning",
+      "json_path": "archive/2026/12/2026-12-24-morning.json"
+    },
     {
       "edition_id": "2026-12-23-evening",
       "title": "Tamil Nadu Politics – Evening Brief – 23 December 2026",
