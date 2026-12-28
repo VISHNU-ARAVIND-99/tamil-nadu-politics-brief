@@ -1,6 +1,19 @@
 {
   "runs": [
     {
+      "run_id": "run-2026-12-28-evening-1798497530",
+      "edition_id": "2026-12-28-evening",
+      "timestamp_ist": "2026-12-29T04:13:16.350957+05:30",
+      "status": "published_delayed",
+      "sources_checked": 14,
+      "raw_items_collected": 175,
+      "clusters_verified": 55,
+      "duration_seconds": 265.72,
+      "ai_provider": "gemini:gemini-3-flash-preview",
+      "tokens_used": 14345,
+      "notes": "Saved to archive/2026/12/2026-12-28-evening.json"
+    },
+    {
       "run_id": "run-2026-12-28-morning-1798440704",
       "edition_id": "2026-12-28-morning",
       "timestamp_ist": "2026-12-28T12:23:17.191656+05:30",
@@ -1286,19 +1299,6 @@
       "ai_provider": "gemini:gemini-flash-lite-latest",
       "tokens_used": 11013,
       "notes": "Saved to archive/2026/11/2026-11-08-morning.json"
-    },
-    {
-      "run_id": "run-2026-11-07-evening-1794073565",
-      "edition_id": "2026-11-07-evening",
-      "timestamp_ist": "2026-11-07T23:18:50.316210+05:30",
-      "status": "published_delayed",
-      "sources_checked": 14,
-      "raw_items_collected": 214,
-      "clusters_verified": 57,
-      "duration_seconds": 165.14,
-      "ai_provider": "gemini:gemini-flash-lite-latest",
-      "tokens_used": 12519,
-      "notes": "Saved to archive/2026/11/2026-11-07-evening.json"
     }
   ]
 }
