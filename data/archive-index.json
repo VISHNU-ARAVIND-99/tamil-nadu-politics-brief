@@ -1,7 +1,53 @@
 {
-  "total_editions": 116,
-  "last_updated_ist": "2026-12-29T12:51:34.654743+05:30",
+  "total_editions": 117,
+  "last_updated_ist": "2026-12-30T01:39:38.042390+05:30",
   "editions": [
+    {
+      "edition_id": "2026-12-29-evening",
+      "title": "Tamil Nadu Politics – Evening Brief – 29 December 2026",
+      "date": "2026-12-29",
+      "edition_type": "evening",
+      "is_test_sample": false,
+      "status": "published_delayed",
+      "published_at_ist": "2026-12-30T01:39:38.042390+05:30",
+      "coverage_start_ist": "2026-12-29T06:00:00+05:30",
+      "coverage_end_ist": "2026-12-29T18:00:00+05:30",
+      "coverage_window": "2026-12-29T06:00:00+05:30 to 2026-12-29T18:00:00+05:30",
+      "reading_time_minutes": 10,
+      "headline": "Tamil Nadu Declares All 38 Districts Drought-Hit With ₹6,000 Crore Relief Package Amid Intense Political Crossfire",
+      "summary_text": "- Tamil Nadu Declares All 38 Districts Drought-Affected and Approves ₹6,000 Crore Relief Package\n- DMK Petitions DVAC to File Corruption Case Against Prohibition Minister Over Bribery Claim\n- CPI(M) Stages Protest in Madurai Accusing Union and State Governments of Squeezing Local Body Funds",
+      "parties": [
+        "AIADMK",
+        "BJP",
+        "DMK",
+        "Left Parties",
+        "PMK",
+        "TVK"
+      ],
+      "topics": [
+        "Agriculture & Water",
+        "Assembly, Courts & Policy",
+        "Centre–State Relations",
+        "Elections",
+        "Government & Administration",
+        "Public Protests & Labour"
+      ],
+      "districts": [
+        "Chennai",
+        "Coimbatore",
+        "Madurai",
+        "Nilgiris",
+        "Ranipet",
+        "Theni",
+        "Thoothukudi",
+        "Tiruchirappalli",
+        "Tirunelveli",
+        "Vellore",
+        "Virudhunagar"
+      ],
+      "url": "edition.html?id=2026-12-29-evening",
+      "json_path": "archive/2026/12/2026-12-29-evening.json"
+    },
     {
       "edition_id": "2026-12-29-morning",
       "title": "Tamil Nadu Politics – Morning Brief – 29 December 2026",
