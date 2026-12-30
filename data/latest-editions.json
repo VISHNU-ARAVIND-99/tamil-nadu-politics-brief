@@ -1,7 +1,7 @@
 {
-  "last_updated_ist": "2026-12-30T12:16:25.822455+05:30",
+  "last_updated_ist": "2026-12-31T01:15:31.050123+05:30",
   "system_status": "operational",
-  "status_message": "Last published — Evening: 2026-12-30T01:39:38.042390+05:30; Morning: 2026-12-30T12:16:25.822455+05:30.",
+  "status_message": "Last published — Evening: 2026-12-31T01:15:31.050123+05:30; Morning: 2026-12-30T12:16:25.822455+05:30.",
   "morning": {
     "edition_id": "2026-12-30-morning",
     "title": "Tamil Nadu Politics – Morning Brief – 30 December 2026",
@@ -45,52 +45,42 @@
     "url": "edition.html?id=2026-12-30-morning"
   },
   "evening": {
-    "edition_id": "2026-12-29-evening",
-    "title": "Tamil Nadu Politics – Evening Brief – 29 December 2026",
-    "date": "2026-12-29",
+    "edition_id": "2026-12-30-evening",
+    "title": "Tamil Nadu Politics – Evening Brief – 30 December 2026",
+    "date": "2026-12-30",
     "edition_type": "evening",
     "is_test_sample": false,
     "status": "published_delayed",
-    "scheduled_time_ist": "2026-12-29T18:00:00+05:30",
-    "generated_at_ist": "2026-12-30T01:39:38.042095+05:30",
-    "published_at_ist": "2026-12-30T01:39:38.042390+05:30",
-    "coverage_start_ist": "2026-12-29T06:00:00+05:30",
-    "coverage_end_ist": "2026-12-29T18:00:00+05:30",
+    "scheduled_time_ist": "2026-12-30T18:00:00+05:30",
+    "generated_at_ist": "2026-12-31T01:15:31.049854+05:30",
+    "published_at_ist": "2026-12-31T01:15:31.050123+05:30",
+    "coverage_start_ist": "2026-12-30T06:00:00+05:30",
+    "coverage_end_ist": "2026-12-30T18:00:00+05:30",
     "reading_time_minutes": 10,
     "word_count": 1500,
-    "headline": "Tamil Nadu Declares All 38 Districts Drought-Hit With ₹6,000 Crore Relief Package Amid Intense Political Crossfire",
-    "big_picture_excerpt": "- Tamil Nadu Declares All 38 Districts Drought-Affected and Approves ₹6,000 Crore Relief Package\n- DMK Petitions DVAC to File Corruption Case Against Prohibition Minister Over Bribery Claim\n- CPI(M) Stages Protest in Madurai Accusing Union and State Governments of Squeezing Local Body Funds",
+    "headline": "Tamil Nadu Challenges Quota Ruling as Government Faces Scrutiny Over Appointments and Drought Response",
+    "big_picture_excerpt": "- Tamil Nadu Appeals Madras HC Ruling on Christian Convert Reservation",
     "parties": [
       "AIADMK",
-      "BJP",
       "DMK",
       "Left Parties",
-      "PMK",
       "TVK"
     ],
     "topics": [
       "Agriculture & Water",
       "Assembly, Courts & Policy",
-      "Centre–State Relations",
-      "Elections",
       "Government & Administration",
-      "Public Protests & Labour"
+      "Political Parties"
     ],
     "districts": [
       "Chennai",
-      "Coimbatore",
       "Madurai",
-      "Nilgiris",
-      "Ranipet",
       "Theni",
       "Thoothukudi",
-      "Tiruchirappalli",
-      "Tirunelveli",
-      "Vellore",
-      "Virudhunagar"
+      "Tirunelveli"
     ],
-    "json_path": "archive/2026/12/2026-12-29-evening.json",
-    "md_path": "archive/2026/12/2026-12-29-evening.md",
-    "url": "edition.html?id=2026-12-29-evening"
+    "json_path": "archive/2026/12/2026-12-30-evening.json",
+    "md_path": "archive/2026/12/2026-12-30-evening.md",
+    "url": "edition.html?id=2026-12-30-evening"
   }
 }
