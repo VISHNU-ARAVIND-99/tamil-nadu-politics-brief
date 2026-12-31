@@ -1,7 +1,47 @@
 {
-  "total_editions": 119,
-  "last_updated_ist": "2026-12-31T01:15:31.050123+05:30",
+  "total_editions": 120,
+  "last_updated_ist": "2026-12-31T12:12:00.654326+05:30",
   "editions": [
+    {
+      "edition_id": "2026-12-31-morning",
+      "title": "Tamil Nadu Politics – Morning Brief – 31 December 2026",
+      "date": "2026-12-31",
+      "edition_type": "morning",
+      "is_test_sample": false,
+      "status": "published_delayed",
+      "published_at_ist": "2026-12-31T12:12:00.654326+05:30",
+      "coverage_start_ist": "2026-12-30T18:00:00+05:30",
+      "coverage_end_ist": "2026-12-31T06:00:00+05:30",
+      "coverage_window": "2026-12-30T18:00:00+05:30 to 2026-12-31T06:00:00+05:30",
+      "reading_time_minutes": 10,
+      "headline": "Tamil Nadu Supreme Court Appeal on Christian Quota and Madurai Prison Security Crisis Dominate State Politics",
+      "summary_text": "- Tamil Nadu Moves Supreme Court Challenging Madras High Court Order Striking Down Quota for Converted Christians\n- BJP Demands Resignation of Chief Minister Vijay and Law Minister Over Madurai Central Prison Riots",
+      "parties": [
+        "AIADMK",
+        "BJP",
+        "DMK",
+        "INC",
+        "TVK"
+      ],
+      "topics": [
+        "Agriculture & Water",
+        "Assembly, Courts & Policy",
+        "Elections",
+        "Government & Administration",
+        "Political Parties",
+        "Public Protests & Labour"
+      ],
+      "districts": [
+        "Chennai",
+        "Cuddalore",
+        "Madurai",
+        "Thanjavur",
+        "Tirunelveli",
+        "Vellore"
+      ],
+      "url": "edition.html?id=2026-12-31-morning",
+      "json_path": "archive/2026/12/2026-12-31-morning.json"
+    },
     {
       "edition_id": "2026-12-30-evening",
       "title": "Tamil Nadu Politics – Evening Brief – 30 December 2026",
