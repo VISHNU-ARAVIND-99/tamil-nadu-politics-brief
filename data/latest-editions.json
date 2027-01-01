@@ -1,49 +1,46 @@
 {
-  "last_updated_ist": "2027-01-01T01:29:30.780750+05:30",
+  "last_updated_ist": "2027-01-01T12:38:48.589126+05:30",
   "system_status": "operational",
-  "status_message": "Last published — Evening: 2027-01-01T01:29:30.780750+05:30; Morning: 2026-12-31T12:12:00.654326+05:30.",
+  "status_message": "Last published — Evening: 2027-01-01T01:29:30.780750+05:30; Morning: 2027-01-01T12:38:48.589126+05:30.",
   "morning": {
-    "edition_id": "2026-12-31-morning",
-    "title": "Tamil Nadu Politics – Morning Brief – 31 December 2026",
-    "date": "2026-12-31",
+    "edition_id": "2027-01-01-morning",
+    "title": "Tamil Nadu Politics – Morning Brief – 1 January 2027",
+    "date": "2027-01-01",
     "edition_type": "morning",
     "is_test_sample": false,
     "status": "published_delayed",
-    "scheduled_time_ist": "2026-12-31T06:00:00+05:30",
-    "generated_at_ist": "2026-12-31T12:12:00.654023+05:30",
-    "published_at_ist": "2026-12-31T12:12:00.654326+05:30",
-    "coverage_start_ist": "2026-12-30T18:00:00+05:30",
-    "coverage_end_ist": "2026-12-31T06:00:00+05:30",
+    "scheduled_time_ist": "2027-01-01T06:00:00+05:30",
+    "generated_at_ist": "2027-01-01T12:38:48.588786+05:30",
+    "published_at_ist": "2027-01-01T12:38:48.589126+05:30",
+    "coverage_start_ist": "2026-12-31T18:00:00+05:30",
+    "coverage_end_ist": "2027-01-01T06:00:00+05:30",
     "reading_time_minutes": 10,
     "word_count": 1500,
-    "headline": "Tamil Nadu Supreme Court Appeal on Christian Quota and Madurai Prison Security Crisis Dominate State Politics",
-    "big_picture_excerpt": "- Tamil Nadu Moves Supreme Court Challenging Madras High Court Order Striking Down Quota for Converted Christians\n- BJP Demands Resignation of Chief Minister Vijay and Law Minister Over Madurai Central Prison Riots",
+    "headline": "Tamil Nadu Seeks Rs 8,000 Crore Central Drought Aid as Political Friction Intensifies Over Infrastructure and Appointments",
+    "big_picture_excerpt": "- Chief Minister C. Joseph Vijay Seeks Over Rs 8,000 Crore in Central Drought Relief for 38 Districts\n- Tamil Nadu Finalizes Pongal Gift Scheme for 2.26 Crore Families with Door-to-Door Token Rollout on January 4",
     "parties": [
       "AIADMK",
       "BJP",
       "DMK",
       "INC",
+      "PMK",
       "TVK"
     ],
     "topics": [
-      "Agriculture & Water",
       "Assembly, Courts & Policy",
+      "Centre–State Relations",
       "Elections",
       "Government & Administration",
-      "Political Parties",
       "Public Protests & Labour"
     ],
     "districts": [
       "Chennai",
-      "Cuddalore",
-      "Madurai",
-      "Thanjavur",
-      "Tirunelveli",
-      "Vellore"
+      "Kallakurichi",
+      "Madurai"
     ],
-    "json_path": "archive/2026/12/2026-12-31-morning.json",
-    "md_path": "archive/2026/12/2026-12-31-morning.md",
-    "url": "edition.html?id=2026-12-31-morning"
+    "json_path": "archive/2027/01/2027-01-01-morning.json",
+    "md_path": "archive/2027/01/2027-01-01-morning.md",
+    "url": "edition.html?id=2027-01-01-morning"
   },
   "evening": {
     "edition_id": "2026-12-31-evening",
