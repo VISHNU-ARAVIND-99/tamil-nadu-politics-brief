@@ -1,7 +1,47 @@
 {
-  "total_editions": 122,
-  "last_updated_ist": "2027-01-01T12:38:48.589126+05:30",
+  "total_editions": 123,
+  "last_updated_ist": "2027-01-02T01:31:31.179683+05:30",
   "editions": [
+    {
+      "edition_id": "2027-01-01-evening",
+      "title": "Tamil Nadu Politics – Evening Brief – 1 January 2027",
+      "date": "2027-01-01",
+      "edition_type": "evening",
+      "is_test_sample": false,
+      "status": "published_delayed",
+      "published_at_ist": "2027-01-02T01:31:31.179683+05:30",
+      "coverage_start_ist": "2027-01-01T06:00:00+05:30",
+      "coverage_end_ist": "2027-01-01T18:00:00+05:30",
+      "coverage_window": "2027-01-01T06:00:00+05:30 to 2027-01-01T18:00:00+05:30",
+      "reading_time_minutes": 10,
+      "headline": "Chief Minister Vijay Seeks Rs 8,000 Crore Central Drought Relief as Political Tensions Peak in Tamil Nadu",
+      "summary_text": "- Chief Minister Vijay Requests Rs 8,000 Crore in Central Aid to Address Statewide Drought Crisis\n- Opposition Parties Launch Fierce Attacks on TVK Government Over Thanjavur Minor Girl Assault",
+      "parties": [
+        "AMMK",
+        "BJP",
+        "DMK",
+        "MDMK",
+        "PMK",
+        "TVK"
+      ],
+      "topics": [
+        "Agriculture & Water",
+        "Assembly, Courts & Policy",
+        "Centre–State Relations",
+        "Education & NEET",
+        "Government & Administration",
+        "Political Parties"
+      ],
+      "districts": [
+        "Chennai",
+        "Kallakurichi",
+        "Madurai",
+        "Thanjavur",
+        "Theni"
+      ],
+      "url": "edition.html?id=2027-01-01-evening",
+      "json_path": "archive/2027/01/2027-01-01-evening.json"
+    },
     {
       "edition_id": "2027-01-01-morning",
       "title": "Tamil Nadu Politics – Morning Brief – 1 January 2027",
